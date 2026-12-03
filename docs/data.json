@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-03T05:56+00:00",
-"market_open": false,
+"updated": "2026-12-03T15:26+00:00",
+"market_open": true,
 "counts": {
 "breakout": 0,
 "undervalued": 0,
 "exhaustion": 0,
 "badnews": 0,
-"catalyst": 12,
+"catalyst": 10,
 "filing": 0
 },
 "modules": {
@@ -72,11 +72,11 @@
 {
 "ticker": "CGON",
 "price": null,
-"score": 90,
+"score": 85,
 "direction": "WATCH",
-"headline": "CGON FDA catalyst DECISION DAY \u00b7 2026-12-02",
+"headline": "CGON FDA catalyst T-1 \u00b7 2026-12-04",
 "reasons": [
-"Readout: cretostimogene grenadenorepvec (adjuvant intravesical) PIVOT-006, Phase 3 topline\u2026",
+"Readout: cretostimogene grenadenorepvec BOND-003 Cohort P (Phase 3) Updated results from BOND-003\u2026",
 "CG Oncology, Inc."
 ],
 "links": [
@@ -85,7 +85,7 @@
 ],
 "note": "",
 "sentiment": "",
-"ts": "2026-12-02T00:45:57.132629"
+"ts": "2026-12-03T05:56:42.601186"
 },
 {
 "ticker": "RIGL",
@@ -194,42 +194,6 @@
 "note": "",
 "sentiment": "",
 "ts": "2026-12-02T11:28:37.136773"
-},
-{
-"ticker": "ABCL",
-"price": null,
-"score": 75,
-"direction": "WATCH",
-"headline": "ABCL FDA catalyst T-7 \u00b7 2026-12-09",
-"reasons": [
-"Readout: ABCL635 Phase 1/2 Efficacy and safety data incl. new first-week VMS data (SABCS 2026\u2026",
-"AbCellera Biologics Inc."
-],
-"links": [
-"https://www.businesswire.com/news/home/20261125371816/en/AbCellera-Announces-Presentation-of-Phase-12-Data-for-ABCL635-at-SABCS-2026",
-"https://www.businesswire.com/news/home/20261125371816/en/AbCellera-Announces-Presentation-of-Phase-12-Data-for-ABCL635-at-SABCS-2026"
-],
-"note": "",
-"sentiment": "",
-"ts": "2026-12-02T00:45:57.143671"
-},
-{
-"ticker": "BCTX",
-"price": null,
-"score": 75,
-"direction": "WATCH",
-"headline": "BCTX FDA catalyst T-7 \u00b7 2026-12-09",
-"reasons": [
-"Readout: Bria-IMT Bria-ABC, Phase 3 PD-L1 CPS and TMB exploratory correlates of overall survival,\u2026",
-"BriaCell Therapeutics Corp."
-],
-"links": [
-"https://www.globenewswire.com/news-release/2026/11/24/3409117/0/en/briacell-to-present-five-clinical-posters-including-late-breaking-phase-3-biomarker-and-safety-findings-at-sabcs-2026.html",
-"https://www.globenewswire.com/news-release/2026/11/24/3409117/0/en/briacell-to-present-five-clinical-posters-including-late-breaking-phase-3-biomarker-and-safety-findings-at-sabcs-2026.html"
-],
-"note": "",
-"sentiment": "",
-"ts": "2026-12-02T00:45:57.135613"
 }
 ],
 "filing": []
@@ -1358,7 +1322,7 @@
 "days": 9,
 "type": "PDUFA",
 "name": "Imsidolimab",
-"cap": 269090116.0,
+"cap": 264857238.0,
 "runway": 19.2,
 "median_move": 0.0,
 "url": "https://www.pdufa.bio/pdufa/VNDA-imsidolimab"
@@ -2462,12 +2426,58 @@
 "days": 14,
 "type": "PDUFA",
 "name": "Relacorilant - (GRACE resubmission)",
-"cap": 8055004800.0,
+"cap": 7954776901.0,
 "runway": null,
 "median_move": null,
 "url": "https://www.pdufa.bio/pdufa/CORT-relacorilant"
 }
 ],
 "scorecard": [],
-"scan_stats": {}
+"scan_stats": {
+"Undervalued + Insider Buying": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-03T15:24"
+},
+"Recent Insider Buying": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-03T15:25"
+},
+"ATH Breakout Watch": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-03T15:25"
+},
+"New 52W High (confirmed)": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-03T15:25"
+},
+"Exhaustion / Short Setup": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-03T15:25"
+},
+"Overbought Signal": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-03T15:25"
+},
+"Earnings Gap Down": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-03T15:26"
+},
+"Analyst Downgrades": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-03T15:26"
+},
+"Top Losers (news check)": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-03T15:26"
+}
+}
 }

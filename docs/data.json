@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-04T15:22+00:00",
-"market_open": true,
+"updated": "2026-12-04T21:17+00:00",
+"market_open": false,
 "counts": {
 "breakout": 0,
 "undervalued": 0,
 "exhaustion": 0,
 "badnews": 0,
-"catalyst": 12,
+"catalyst": 9,
 "filing": 0
 },
 "modules": {
@@ -32,42 +32,6 @@
 "note": "",
 "sentiment": "",
 "ts": "2026-12-04T06:37:20.529950"
-},
-{
-"ticker": "BLTE",
-"price": null,
-"score": 90,
-"direction": "WATCH",
-"headline": "BLTE FDA catalyst DECISION DAY \u00b7 2026-12-03",
-"reasons": [
-"Readout: tinlarebant Phase 3 DRAGON Results, FLORetina ICOOR 2026 free paper",
-"Belite Bio, Inc"
-],
-"links": [
-"https://www.globenewswire.com/news-release/2026/11/30/3411882/0/en/belite-bio-announces-oral-presentations-at-the-floretina-icoor-meeting-2026-and-the-eyenovate-retina-futura-clinical-trials-conference.html",
-"https://www.globenewswire.com/news-release/2026/11/30/3411882/0/en/belite-bio-announces-oral-presentations-at-the-floretina-icoor-meeting-2026-and-the-eyenovate-retina-futura-clinical-trials-conference.html"
-],
-"note": "",
-"sentiment": "",
-"ts": "2026-12-03T05:56:42.597982"
-},
-{
-"ticker": "ARWR",
-"price": null,
-"score": 90,
-"direction": "WATCH",
-"headline": "ARWR FDA catalyst DECISION DAY \u00b7 2026-12-03",
-"reasons": [
-"Readout: ARO-ALK7 Phase 1/2a Interim safety and pharmacodynamics results, WCIRDC 2026 poster\u2026",
-"Arrowhead Pharmaceuticals, Inc."
-],
-"links": [
-"https://www.businesswire.com/news/home/20261201666559/en/Arrowhead-Pharmaceuticals-to-Present-New-Data-at-the-Upcoming-World-Congress-of-Insulin-Resistance-Diabetes-and-Cardiovascular-Disease/",
-"https://www.businesswire.com/news/home/20261201666559/en/Arrowhead-Pharmaceuticals-to-Present-New-Data-at-the-Upcoming-World-Congress-of-Insulin-Resistance-Diabetes-and-Cardiovascular-Disease/"
-],
-"note": "",
-"sentiment": "",
-"ts": "2026-12-03T05:56:42.596095"
 },
 {
 "ticker": "XENE",
@@ -212,24 +176,6 @@
 "note": "",
 "sentiment": "",
 "ts": "2026-12-04T06:37:20.541115"
-},
-{
-"ticker": "CELC",
-"price": null,
-"score": 75,
-"direction": "WATCH",
-"headline": "CELC FDA catalyst T-7 \u00b7 2026-12-10",
-"reasons": [
-"Readout: gedatolisib Phase 3 VIKTORIA-1 Extended safety analysis (SABCS 2026 poster P4-13-25)",
-"Celcuity Inc."
-],
-"links": [
-"https://www.globenewswire.com/news-release/2026/11/30/3411918/0/en/celcuity-announces-multiple-presentations-at-the-2026-san-antonio-breast-cancer-symposium.html",
-"https://www.globenewswire.com/news-release/2026/11/30/3411918/0/en/celcuity-announces-multiple-presentations-at-the-2026-san-antonio-breast-cancer-symposium.html"
-],
-"note": "",
-"sentiment": "",
-"ts": "2026-12-03T05:56:42.607528"
 }
 ],
 "filing": []
@@ -1334,7 +1280,7 @@
 "days": 8,
 "type": "PDUFA",
 "name": "Imsidolimab",
-"cap": 255786776.0,
+"cap": 260926699.0,
 "runway": 19.2,
 "median_move": 0.0,
 "url": "https://www.pdufa.bio/pdufa/VNDA-imsidolimab"
@@ -2438,7 +2384,7 @@
 "days": 13,
 "type": "PDUFA",
 "name": "Relacorilant - (GRACE resubmission)",
-"cap": 8165542230.0,
+"cap": 8085101625.0,
 "runway": null,
 "median_move": null,
 "url": "https://www.pdufa.bio/pdufa/CORT-relacorilant"
@@ -2457,41 +2403,5 @@
 }
 ],
 "scorecard": [],
-"scan_stats": {
-"ATH Breakout Watch": {
-"rows": 0,
-"alerts": 0,
-"at": "2026-12-04T15:21"
-},
-"New 52W High (confirmed)": {
-"rows": 0,
-"alerts": 0,
-"at": "2026-12-04T15:21"
-},
-"Exhaustion / Short Setup": {
-"rows": 0,
-"alerts": 0,
-"at": "2026-12-04T15:21"
-},
-"Overbought Signal": {
-"rows": 0,
-"alerts": 0,
-"at": "2026-12-04T15:22"
-},
-"Earnings Gap Down": {
-"rows": 0,
-"alerts": 0,
-"at": "2026-12-04T15:22"
-},
-"Analyst Downgrades": {
-"rows": 0,
-"alerts": 0,
-"at": "2026-12-04T15:22"
-},
-"Top Losers (news check)": {
-"rows": 0,
-"alerts": 0,
-"at": "2026-12-04T15:22"
-}
-}
+"scan_stats": {}
 }

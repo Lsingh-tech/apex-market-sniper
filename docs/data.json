@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-08T17:30+00:00",
-"market_open": true,
+"updated": "2026-12-08T23:51+00:00",
+"market_open": false,
 "counts": {
 "breakout": 0,
 "undervalued": 0,
 "exhaustion": 0,
 "badnews": 0,
-"catalyst": 45,
+"catalyst": 48,
 "filing": 0
 },
 "modules": {
@@ -15,6 +15,42 @@
 "exhaustion": [],
 "badnews": [],
 "catalyst": [
+{
+"ticker": "ANIX",
+"price": null,
+"score": 90,
+"direction": "WATCH",
+"headline": "ANIX FDA catalyst DECISION DAY \u00b7 2026-12-08",
+"reasons": [
+"Readout: alpha-lactalbumin breast cancer vaccine Phase 1 (completed) data, SABCS presentation",
+"Anixa Biosciences, Inc."
+],
+"links": [
+"https://www.prnewswire.com/news-releases/anixa-biosciences-announces-positive-data-from-completed-breast-cancer-vaccine-phase-1-trial-at-2026-san-antonio-breast-cancer-symposium-302960928.html",
+"https://www.prnewswire.com/news-releases/anixa-biosciences-announces-positive-data-from-completed-breast-cancer-vaccine-phase-1-trial-at-2026-san-antonio-breast-cancer-symposium-302960928.html"
+],
+"note": "",
+"sentiment": "",
+"ts": "2026-12-08T23:51:18.052965"
+},
+{
+"ticker": "OLMA",
+"price": null,
+"score": 90,
+"direction": "WATCH",
+"headline": "OLMA FDA catalyst DECISION DAY \u00b7 2026-12-08",
+"reasons": [
+"Readout: palazestrant (OP-1250) + atirmociclib Phase 1b combination data, SABCS poster spotlight\u2026",
+"Olema Pharmaceuticals, Inc."
+],
+"links": [
+"https://www.globenewswire.com/news-release/2026/12/08/3417640/0/en/olema-oncology-announces-data-highlighting-advancement-of-palazestrant-and-op-3136-programs-at-the-2026-san-antonio-breast-cancer-symposium.html",
+"https://ir.olema.com/news-releases/news-release-details/olema-oncology-present-combination-data-palazestrant-and-op-3136"
+],
+"note": "",
+"sentiment": "",
+"ts": "2026-12-08T23:51:18.051111"
+},
 {
 "ticker": "ABBV",
 "price": null,
@@ -250,6 +286,42 @@
 "ts": "2026-12-07T17:56:37.158722"
 },
 {
+"ticker": "DNTH",
+"price": null,
+"score": 85,
+"direction": "WATCH",
+"headline": "DNTH FDA catalyst T-1 \u00b7 2026-12-09",
+"reasons": [
+"Readout: claseprubart MoMeNtum Phase 2 top-line results",
+"Dianthus Therapeutics, Inc."
+],
+"links": [
+"https://www.globenewswire.com/news-release/2026/12/08/3417761/0/en/dianthus-therapeutics-to-host-conference-call-and-webcast-to-discuss-results-from-the-phase-2-momentum-trial-of-claseprubart-in-multifocal-motor-neuropathy-mmn.html",
+"https://www.globenewswire.com/news-release/2026/12/08/3417761/0/en/dianthus-therapeutics-to-host-conference-call-and-webcast-to-discuss-results-from-the-phase-2-momentum-trial-of-claseprubart-in-multifocal-motor-neuropathy-mmn.html"
+],
+"note": "",
+"sentiment": "",
+"ts": "2026-12-08T23:51:18.056225"
+},
+{
+"ticker": "MBX",
+"price": null,
+"score": 85,
+"direction": "WATCH",
+"headline": "MBX FDA catalyst T-1 \u00b7 2026-12-09",
+"reasons": [
+"Readout: MBX 4291 (GLP-1/GIP co-agonist prodrug) Phase 1 MAD (Part C) Topline 12-week results",
+"MBX Biosciences, Inc."
+],
+"links": [
+"https://www.globenewswire.com/news-release/2026/12/08/3417760/0/en/mbx-biosciences-to-report-topline-12-week-results-from-ongoing-phase-1-trial-of-mbx-4291-in-adults-with-obesity-on-wednesday-december-9.html",
+"https://www.globenewswire.com/news-release/2026/12/08/3417760/0/en/mbx-biosciences-to-report-topline-12-week-results-from-ongoing-phase-1-trial-of-mbx-4291-in-adults-with-obesity-on-wednesday-december-9.html"
+],
+"note": "",
+"sentiment": "",
+"ts": "2026-12-08T23:51:18.054562"
+},
+{
 "ticker": "ABCL",
 "price": null,
 "score": 85,
@@ -284,24 +356,6 @@
 "note": "",
 "sentiment": "",
 "ts": "2026-12-08T02:42:28.395640"
-},
-{
-"ticker": "OLMA",
-"price": null,
-"score": 85,
-"direction": "WATCH",
-"headline": "OLMA FDA catalyst T-1 \u00b7 2026-12-09",
-"reasons": [
-"Readout: OP-3136 (KAT6A/B inhibitor), monotherapy and combination Phase 1 data, SABCS poster\u2026",
-"Olema Pharmaceuticals, Inc."
-],
-"links": [
-"https://ir.olema.com/news-releases/news-release-details/olema-oncology-present-combination-data-palazestrant-and-op-3136",
-"https://ir.olema.com/news-releases/news-release-details/olema-oncology-present-combination-data-palazestrant-and-op-3136"
-],
-"note": "",
-"sentiment": "",
-"ts": "2026-12-08T02:42:28.388507"
 },
 {
 "ticker": "BCTX",
@@ -856,6 +910,18 @@
 "url": "https://www.globenewswire.com/news-release/2026/12/08/3417076/0/en/alx-oncology-announces-promising-data-from-phase-1-dose-escalation-study-of-alx2004-in-egfr-expressing-solid-tumors.html"
 },
 {
+"ticker": "ANIX",
+"company": "Anixa Biosciences, Inc.",
+"date": "2026-12-08",
+"days": 0,
+"type": "Readout",
+"name": "alpha-lactalbumin breast cancer vaccine Phase 1 (completed) data, SABCS presentation",
+"cap": null,
+"runway": null,
+"median_move": null,
+"url": "https://www.prnewswire.com/news-releases/anixa-biosciences-announces-positive-data-from-completed-breast-cancer-vaccine-phase-1-trial-at-2026-san-antonio-breast-cancer-symposium-302960928.html"
+},
+{
 "ticker": "ARQT",
 "company": "Arcutis Biotherapeutics Inc.",
 "date": "2026-12-08",
@@ -928,6 +994,42 @@
 "url": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html"
 },
 {
+"ticker": "OLMA",
+"company": "Olema Pharmaceuticals, Inc.",
+"date": "2026-12-08",
+"days": 0,
+"type": "Readout",
+"name": "OP-3136 (KAT6A/B inhibitor), monotherapy and combination Phase 1 data, SABCS poster\u2026",
+"cap": null,
+"runway": null,
+"median_move": null,
+"url": "https://www.globenewswire.com/news-release/2026/12/08/3417640/0/en/olema-oncology-announces-data-highlighting-advancement-of-palazestrant-and-op-3136-programs-at-the-2026-san-antonio-breast-cancer-symposium.html"
+},
+{
+"ticker": "OLMA",
+"company": "Olema Pharmaceuticals, Inc.",
+"date": "2026-12-08",
+"days": 0,
+"type": "Readout",
+"name": "palazestrant (OP-1250) + everolimus Phase 1b/2 combination data, SABCS poster P4-13-28",
+"cap": null,
+"runway": null,
+"median_move": null,
+"url": "https://www.globenewswire.com/news-release/2026/12/08/3417640/0/en/olema-oncology-announces-data-highlighting-advancement-of-palazestrant-and-op-3136-programs-at-the-2026-san-antonio-breast-cancer-symposium.html"
+},
+{
+"ticker": "OLMA",
+"company": "Olema Pharmaceuticals, Inc.",
+"date": "2026-12-08",
+"days": 0,
+"type": "Readout",
+"name": "palazestrant (OP-1250) + atirmociclib Phase 1b combination data, SABCS poster spotlight\u2026",
+"cap": null,
+"runway": null,
+"median_move": null,
+"url": "https://www.globenewswire.com/news-release/2026/12/08/3417640/0/en/olema-oncology-announces-data-highlighting-advancement-of-palazestrant-and-op-3136-programs-at-the-2026-san-antonio-breast-cancer-symposium.html"
+},
+{
 "ticker": "ABCL",
 "company": "AbCellera Biologics Inc.",
 "date": "2026-12-09",
@@ -950,6 +1052,18 @@
 "runway": null,
 "median_move": null,
 "url": "https://www.globenewswire.com/news-release/2026/11/24/3409117/0/en/briacell-to-present-five-clinical-posters-including-late-breaking-phase-3-biomarker-and-safety-findings-at-sabcs-2026.html"
+},
+{
+"ticker": "DNTH",
+"company": "Dianthus Therapeutics, Inc.",
+"date": "2026-12-09",
+"days": 1,
+"type": "Readout",
+"name": "claseprubart MoMeNtum Phase 2 top-line results",
+"cap": null,
+"runway": null,
+"median_move": null,
+"url": "https://www.globenewswire.com/news-release/2026/12/08/3417761/0/en/dianthus-therapeutics-to-host-conference-call-and-webcast-to-discuss-results-from-the-phase-2-momentum-trial-of-claseprubart-in-multifocal-motor-neuropathy-mmn.html"
 },
 {
 "ticker": "JAZZ",
@@ -976,6 +1090,18 @@
 "url": "https://www.prnewswire.com/news-releases/jazz-pharmaceuticals-to-present-ziihera-zanidatamab-hrii-research-alongside-real-world-evidence-highlighting-unmet-needs-in-metastatic-breast-cancer-at-sabcs-2026-302953756.html"
 },
 {
+"ticker": "MBX",
+"company": "MBX Biosciences, Inc.",
+"date": "2026-12-09",
+"days": 1,
+"type": "Readout",
+"name": "MBX 4291 (GLP-1/GIP co-agonist prodrug) Phase 1 MAD (Part C) Topline 12-week results",
+"cap": null,
+"runway": null,
+"median_move": null,
+"url": "https://www.globenewswire.com/news-release/2026/12/08/3417760/0/en/mbx-biosciences-to-report-topline-12-week-results-from-ongoing-phase-1-trial-of-mbx-4291-in-adults-with-obesity-on-wednesday-december-9.html"
+},
+{
 "ticker": "NVS",
 "company": "Novartis Ag",
 "date": "2026-12-09",
@@ -998,18 +1124,6 @@
 "runway": null,
 "median_move": null,
 "url": "https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html"
-},
-{
-"ticker": "OLMA",
-"company": "Olema Pharmaceuticals, Inc.",
-"date": "2026-12-09",
-"days": 1,
-"type": "Readout",
-"name": "OP-3136 (KAT6A/B inhibitor), monotherapy and combination Phase 1 data, SABCS poster\u2026",
-"cap": null,
-"runway": null,
-"median_move": null,
-"url": "https://ir.olema.com/news-releases/news-release-details/olema-oncology-present-combination-data-palazestrant-and-op-3136"
 },
 {
 "ticker": "PRQR",
@@ -1046,18 +1160,6 @@
 "runway": null,
 "median_move": null,
 "url": "https://www.prnewswire.com/news-releases/intensity-therapeutics-invincible-4-study-data-accepted-for-a-reception-session-poster-presentation-at-the-san-antonio-breast-cancer-symposium-sabcs-302956219.html"
-},
-{
-"ticker": "OLMA",
-"company": "Olema Pharmaceuticals, Inc.",
-"date": "2026-12-10",
-"days": 2,
-"type": "Readout",
-"name": "palazestrant (OP-1250) + everolimus Phase 1b/2 combination data, SABCS poster P4-13-28",
-"cap": null,
-"runway": null,
-"median_move": null,
-"url": "https://ir.olema.com/news-releases/news-release-details/olema-oncology-present-combination-data-palazestrant-and-op-3136"
 },
 {
 "ticker": "RIGL",
@@ -1142,18 +1244,6 @@
 "runway": null,
 "median_move": null,
 "url": "https://www.prnewswire.com/news-releases/lilly-highlights-strength-of-breast-cancer-portfolio-with-new-data-across-validated-drivers-of-hormone-receptor-positive-disease-at-the-2026-san-antonio-breast-cancer-symposium-302948353.html"
-},
-{
-"ticker": "OLMA",
-"company": "Olema Pharmaceuticals, Inc.",
-"date": "2026-12-11",
-"days": 3,
-"type": "Readout",
-"name": "palazestrant (OP-1250) + atirmociclib Phase 1b combination data, SABCS poster spotlight\u2026",
-"cap": null,
-"runway": null,
-"median_move": null,
-"url": "https://ir.olema.com/news-releases/news-release-details/olema-oncology-present-combination-data-palazestrant-and-op-3136"
 },
 {
 "ticker": "RIGL",
@@ -1846,7 +1936,7 @@
 "days": 4,
 "type": "PDUFA",
 "name": "Imsidolimab",
-"cap": 249437471.0,
+"cap": 243088154.0,
 "runway": 19.2,
 "median_move": -1.27,
 "url": "https://www.pdufa.bio/pdufa/VNDA-imsidolimab"
@@ -2974,7 +3064,7 @@
 "days": 9,
 "type": "PDUFA",
 "name": "Relacorilant - (GRACE resubmission)",
-"cap": 7709712135.0,
+"cap": 7668671010.0,
 "runway": null,
 "median_move": null,
 "url": "https://www.pdufa.bio/pdufa/CORT-relacorilant"
@@ -3022,58 +3112,12 @@
 "days": 14,
 "type": "PDUFA",
 "name": "Lorundrostat",
-"cap": 1215003285.0,
+"cap": 1199948556.0,
 "runway": 56.8,
 "median_move": 0.0,
 "url": "https://www.pdufa.bio/pdufa/MLYS-lorundrostat"
 }
 ],
 "scorecard": [],
-"scan_stats": {
-"Undervalued + Insider Buying": {
-"rows": 0,
-"alerts": 0,
-"at": "2026-12-08T17:28"
-},
-"Recent Insider Buying": {
-"rows": 0,
-"alerts": 0,
-"at": "2026-12-08T17:29"
-},
-"ATH Breakout Watch": {
-"rows": 0,
-"alerts": 0,
-"at": "2026-12-08T17:29"
-},
-"New 52W High (confirmed)": {
-"rows": 0,
-"alerts": 0,
-"at": "2026-12-08T17:29"
-},
-"Exhaustion / Short Setup": {
-"rows": 0,
-"alerts": 0,
-"at": "2026-12-08T17:29"
-},
-"Overbought Signal": {
-"rows": 0,
-"alerts": 0,
-"at": "2026-12-08T17:30"
-},
-"Earnings Gap Down": {
-"rows": 0,
-"alerts": 0,
-"at": "2026-12-08T17:30"
-},
-"Analyst Downgrades": {
-"rows": 0,
-"alerts": 0,
-"at": "2026-12-08T17:30"
-},
-"Top Losers (news check)": {
-"rows": 0,
-"alerts": 0,
-"at": "2026-12-08T17:30"
-}
-}
+"scan_stats": {}
 }

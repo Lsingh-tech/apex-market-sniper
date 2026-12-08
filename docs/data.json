@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-08T02:42+00:00",
-"market_open": false,
+"updated": "2026-12-08T17:30+00:00",
+"market_open": true,
 "counts": {
 "breakout": 0,
 "undervalued": 0,
 "exhaustion": 0,
 "badnews": 0,
-"catalyst": 39,
+"catalyst": 45,
 "filing": 0
 },
 "modules": {
@@ -15,6 +15,114 @@
 "exhaustion": [],
 "badnews": [],
 "catalyst": [
+{
+"ticker": "ABBV",
+"price": null,
+"score": 90,
+"direction": "WATCH",
+"headline": "ABBV FDA catalyst DECISION DAY \u00b7 2026-12-08",
+"reasons": [
+"Readout: atogepant (QULIPTA / AQUIPTA) Phase 3 LUNA Full results (European Headache Congress\u2026",
+"AbbVie"
+],
+"links": [
+"https://www.prnewswire.com/news-releases/abbvie-presents-full-phase-3-luna-results-showing-3-in-4-women-on-aquipta-atogepant-had-at-least-50-fewer-menstrual-migraine-days-302959564.html",
+"https://www.prnewswire.com/news-releases/abbvie-presents-full-phase-3-luna-results-showing-3-in-4-women-on-aquipta-atogepant-had-at-least-50-fewer-menstrual-migraine-days-302959564.html"
+],
+"note": "",
+"sentiment": "",
+"ts": "2026-12-08T17:28:47.010164"
+},
+{
+"ticker": "MRKR",
+"price": null,
+"score": 90,
+"direction": "WATCH",
+"headline": "MRKR FDA catalyst DECISION DAY \u00b7 2026-12-08",
+"reasons": [
+"Readout: MT-601 (neldaleucel) APOLLO (Phase 1) Additional patient data and updated response\u2026",
+"Marker Therapeutics, Inc."
+],
+"links": [
+"https://www.globenewswire.com/news-release/2026/12/08/3417044/0/en/marker-therapeutics-reports-positive-clinical-activity-and-durability-of-response-in-phase-1-apollo-study-of-neldaleucel-mt-601-in-lymphoma.html",
+"https://www.globenewswire.com/news-release/2026/11/19/3406436/0/en/marker-therapeutics-awarded-16-2-million-cprit-grant-to-advance-mt-601-in-phase-2-apollo-study.html"
+],
+"note": "",
+"sentiment": "",
+"ts": "2026-12-08T17:28:47.007562"
+},
+{
+"ticker": "JSPR",
+"price": null,
+"score": 90,
+"direction": "WATCH",
+"headline": "JSPR FDA catalyst DECISION DAY \u00b7 2026-12-08",
+"reasons": [
+"Readout: Briquilimab Phase 1/2 case control study Initial data",
+"Jasper Therapeutics, Inc."
+],
+"links": [
+"https://www.sec.gov/Archives/edgar/data/1788028/000121390026127455/ea0314736-8k_jasper.htm",
+"https://www.globenewswire.com/news-release/2026/11/16/3403434/0/en/jasper-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html"
+],
+"note": "",
+"sentiment": "",
+"ts": "2026-12-08T17:28:47.005093"
+},
+{
+"ticker": "ALXO",
+"price": null,
+"score": 90,
+"direction": "WATCH",
+"headline": "ALXO FDA catalyst DECISION DAY \u00b7 2026-12-08",
+"reasons": [
+"Readout: ALX2004 (EGFR-targeted antibody-drug conjugate) Phase 1 ALX2004 dose-escalation Initial\u2026",
+"ALX Oncology Holdings Inc."
+],
+"links": [
+"https://www.globenewswire.com/news-release/2026/12/08/3417076/0/en/alx-oncology-announces-promising-data-from-phase-1-dose-escalation-study-of-alx2004-in-egfr-expressing-solid-tumors.html",
+"https://www.globenewswire.com/news-release/2026/12/07/3416840/0/en/alx-oncology-to-host-kol-webinar-highlighting-initial-data-from-phase-1-dose-escalation-study-of-alx2004-in-egfr-expressing-solid-tumors-on-december-8-2026.html"
+],
+"note": "",
+"sentiment": "",
+"ts": "2026-12-08T17:28:47.001887"
+},
+{
+"ticker": "IMUX",
+"price": null,
+"score": 90,
+"direction": "WATCH",
+"headline": "IMUX FDA catalyst DECISION DAY \u00b7 2026-12-08",
+"reasons": [
+"Readout: vidofludimus calcium (IMU-838) ENSURE-1 and ENSURE-2 Phase 3 top-line data",
+"Immunic, Inc."
+],
+"links": [
+"https://www.prnewswire.com/news-releases/immunic-announces-topline-results-for-phase-3-ensure-1-and-ensure-2-trials-of-vidofludimus-calcium-in-relapsing-multiple-sclerosis-302960434.html",
+"https://www.prnewswire.com/news-releases/immunic-inc-reports-third-quarter-2026-financial-results-and-provides-corporate-update-302938612.html"
+],
+"note": "",
+"sentiment": "",
+"ts": "2026-12-08T17:28:46.999388"
+},
+{
+"ticker": "ARQT",
+"price": null,
+"score": 90,
+"direction": "WATCH",
+"headline": "ARQT FDA catalyst DECISION DAY \u00b7 2026-12-08",
+"reasons": [
+"Readout: ZORYVE (roflumilast) foam 0.3% Phase 2 proof-of-concept study Phase 2 topline results",
+"Arcutis Biotherapeutics Inc."
+],
+"links": [
+"https://www.globenewswire.com/news-release/2026/12/08/3417048/0/en/arcutis-announces-positive-results-from-proof-of-concept-study-of-zoryve-roflumilast-foam-0-3-in-vitiligo-and-decision-to-advance-into-registrational-program.html",
+"https://www.globenewswire.com/news-release/2026/11/04/3395758/0/en/arcutis-announces-third-quarter-2026-financial-results-and-provides-business-update.html"
+],
+"note": "",
+"sentiment": "",
+"ts": "2026-12-08T17:28:46.996117"
+},
 {
 "ticker": "NVS",
 "price": null,
@@ -724,6 +832,54 @@
 },
 "catalysts": [
 {
+"ticker": "ABBV",
+"company": "AbbVie",
+"date": "2026-12-08",
+"days": 0,
+"type": "Readout",
+"name": "atogepant (QULIPTA / AQUIPTA) Phase 3 LUNA Full results (European Headache Congress\u2026",
+"cap": null,
+"runway": null,
+"median_move": null,
+"url": "https://www.prnewswire.com/news-releases/abbvie-presents-full-phase-3-luna-results-showing-3-in-4-women-on-aquipta-atogepant-had-at-least-50-fewer-menstrual-migraine-days-302959564.html"
+},
+{
+"ticker": "ALXO",
+"company": "ALX Oncology Holdings Inc.",
+"date": "2026-12-08",
+"days": 0,
+"type": "Readout",
+"name": "ALX2004 (EGFR-targeted antibody-drug conjugate) Phase 1 ALX2004 dose-escalation Initial\u2026",
+"cap": null,
+"runway": null,
+"median_move": null,
+"url": "https://www.globenewswire.com/news-release/2026/12/08/3417076/0/en/alx-oncology-announces-promising-data-from-phase-1-dose-escalation-study-of-alx2004-in-egfr-expressing-solid-tumors.html"
+},
+{
+"ticker": "ARQT",
+"company": "Arcutis Biotherapeutics Inc.",
+"date": "2026-12-08",
+"days": 0,
+"type": "Readout",
+"name": "ZORYVE (roflumilast) foam 0.3% Phase 2 proof-of-concept study Phase 2 topline results",
+"cap": null,
+"runway": null,
+"median_move": null,
+"url": "https://www.globenewswire.com/news-release/2026/12/08/3417048/0/en/arcutis-announces-positive-results-from-proof-of-concept-study-of-zoryve-roflumilast-foam-0-3-in-vitiligo-and-decision-to-advance-into-registrational-program.html"
+},
+{
+"ticker": "IMUX",
+"company": "Immunic, Inc.",
+"date": "2026-12-08",
+"days": 0,
+"type": "Readout",
+"name": "vidofludimus calcium (IMU-838) ENSURE-1 and ENSURE-2 Phase 3 top-line data",
+"cap": null,
+"runway": null,
+"median_move": null,
+"url": "https://www.prnewswire.com/news-releases/immunic-announces-topline-results-for-phase-3-ensure-1-and-ensure-2-trials-of-vidofludimus-calcium-in-relapsing-multiple-sclerosis-302960434.html"
+},
+{
 "ticker": "JAZZ",
 "company": "Jazz Pharmaceuticals plc",
 "date": "2026-12-08",
@@ -734,6 +890,30 @@
 "runway": null,
 "median_move": null,
 "url": "https://www.prnewswire.com/news-releases/jazz-pharmaceuticals-to-present-ziihera-zanidatamab-hrii-research-alongside-real-world-evidence-highlighting-unmet-needs-in-metastatic-breast-cancer-at-sabcs-2026-302953756.html"
+},
+{
+"ticker": "JSPR",
+"company": "Jasper Therapeutics, Inc.",
+"date": "2026-12-08",
+"days": 0,
+"type": "Readout",
+"name": "Briquilimab Phase 1/2 case control study Initial data",
+"cap": null,
+"runway": null,
+"median_move": null,
+"url": "https://www.sec.gov/Archives/edgar/data/1788028/000121390026127455/ea0314736-8k_jasper.htm"
+},
+{
+"ticker": "MRKR",
+"company": "Marker Therapeutics, Inc.",
+"date": "2026-12-08",
+"days": 0,
+"type": "Readout",
+"name": "MT-601 (neldaleucel) APOLLO (Phase 1) Additional patient data and updated response\u2026",
+"cap": null,
+"runway": null,
+"median_move": null,
+"url": "https://www.globenewswire.com/news-release/2026/12/08/3417044/0/en/marker-therapeutics-reports-positive-clinical-activity-and-durability-of-response-in-phase-1-apollo-study-of-neldaleucel-mt-601-in-lymphoma.html"
 },
 {
 "ticker": "NVS",
@@ -1666,7 +1846,7 @@
 "days": 4,
 "type": "PDUFA",
 "name": "Imsidolimab",
-"cap": 256996183.0,
+"cap": 249437471.0,
 "runway": 19.2,
 "median_move": -1.27,
 "url": "https://www.pdufa.bio/pdufa/VNDA-imsidolimab"
@@ -1934,6 +2114,18 @@
 "runway": null,
 "median_move": null,
 "url": "https://ir.genmab.com/news-releases/news-release-details/genmab-present-results-comprehensive-epcoritamab-development/"
+},
+{
+"ticker": "INAB",
+"company": "IN8bio, Inc.",
+"date": "2026-12-13",
+"days": 5,
+"type": "Readout",
+"name": "INB-100 Phase 1 (expansion) Updated Phase 1 clinical data (ASH 2026 poster, Abstract 4173)",
+"cap": null,
+"runway": null,
+"median_move": null,
+"url": "https://www.globenewswire.com/news-release/2026/12/08/3417146/0/en/in8bio-to-present-updated-phase-1-clinical-data-from-inb-100-at-the-2026-ash-annual-meeting.html"
 },
 {
 "ticker": "INCY",
@@ -2782,7 +2974,7 @@
 "days": 9,
 "type": "PDUFA",
 "name": "Relacorilant - (GRACE resubmission)",
-"cap": 7838307660.0,
+"cap": 7709712135.0,
 "runway": null,
 "median_move": null,
 "url": "https://www.pdufa.bio/pdufa/CORT-relacorilant"
@@ -2830,12 +3022,58 @@
 "days": 14,
 "type": "PDUFA",
 "name": "Lorundrostat",
-"cap": 1263709660.0,
+"cap": 1215003285.0,
 "runway": 56.8,
 "median_move": 0.0,
 "url": "https://www.pdufa.bio/pdufa/MLYS-lorundrostat"
 }
 ],
 "scorecard": [],
-"scan_stats": {}
+"scan_stats": {
+"Undervalued + Insider Buying": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-08T17:28"
+},
+"Recent Insider Buying": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-08T17:29"
+},
+"ATH Breakout Watch": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-08T17:29"
+},
+"New 52W High (confirmed)": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-08T17:29"
+},
+"Exhaustion / Short Setup": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-08T17:29"
+},
+"Overbought Signal": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-08T17:30"
+},
+"Earnings Gap Down": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-08T17:30"
+},
+"Analyst Downgrades": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-08T17:30"
+},
+"Top Losers (news check)": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-08T17:30"
+}
+}
 }

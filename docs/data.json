@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-11T06:17+00:00",
+"updated": "2026-12-11T22:41+00:00",
 "market_open": false,
 "counts": {
 "breakout": 0,
 "undervalued": 0,
 "exhaustion": 0,
 "badnews": 0,
-"catalyst": 41,
+"catalyst": 35,
 "filing": 0
 },
 "modules": {
@@ -15,6 +15,24 @@
 "exhaustion": [],
 "badnews": [],
 "catalyst": [
+{
+"ticker": "ATOS",
+"price": null,
+"score": 90,
+"direction": "WATCH",
+"headline": "ATOS FDA catalyst DECISION DAY \u00b7 2026-12-11",
+"reasons": [
+"Readout: (Z)-endoxifen + elagolix / (Z)-endoxifen + abemaciclib I-SPY2 Phase 2 Select data, SABCS oral RF7-2",
+"Atossa Therapeutics, Inc."
+],
+"links": [
+"https://www.prnewswire.com/news-releases/atossa-therapeutics-announces-four-z-endoxifen-abstracts-at-the-2026-san-antonio-breast-cancer-symposium-302954759.html",
+"https://www.prnewswire.com/news-releases/atossa-therapeutics-announces-four-z-endoxifen-abstracts-at-the-2026-san-antonio-breast-cancer-symposium-302954759.html"
+],
+"note": "",
+"sentiment": "",
+"ts": "2026-12-11T22:41:24.031123"
+},
 {
 "ticker": "RIGL",
 "price": null,
@@ -70,166 +88,76 @@
 "ts": "2026-12-11T06:17:41.318353"
 },
 {
-"ticker": "INTS",
+"ticker": "JNJ",
 "price": null,
-"score": 90,
+"score": 85,
 "direction": "WATCH",
-"headline": "INTS FDA catalyst DECISION DAY \u00b7 2026-12-10",
+"headline": "JNJ FDA catalyst T-1 \u00b7 2026-12-12",
 "reasons": [
-"Readout: INT230-6, INVINCIBLE-4-SAKK 66/22 Efficacy and safety, first 14 patients (SABCS 2026\u2026",
-"Intensity Therapeutics, Inc."
+"Readout: daratumumab Phase 3 AQUILA Final analyses of survival outcomes (ASH 2026 oral #0112)",
+"Johnson & Johnson"
 ],
 "links": [
-"https://www.prnewswire.com/news-releases/intensity-therapeutics-invincible-4-study-data-accepted-for-a-reception-session-poster-presentation-at-the-san-antonio-breast-cancer-symposium-sabcs-302956219.html",
-"https://www.prnewswire.com/news-releases/intensity-therapeutics-invincible-4-study-data-accepted-for-a-reception-session-poster-presentation-at-the-san-antonio-breast-cancer-symposium-sabcs-302956219.html"
+"https://www.jnj.com/innovativemedicine/download/ASH-2026-abstract-chart",
+"https://www.jnj.com/innovativemedicine/download/ASH-2026-abstract-chart"
 ],
 "note": "",
 "sentiment": "",
-"ts": "2026-12-10T03:50:22.031741"
+"ts": "2026-12-11T22:41:24.053846"
 },
 {
-"ticker": "CELC",
+"ticker": "AUTL",
 "price": null,
-"score": 90,
+"score": 85,
 "direction": "WATCH",
-"headline": "CELC FDA catalyst DECISION DAY \u00b7 2026-12-10",
+"headline": "AUTL FDA catalyst T-1 \u00b7 2026-12-12",
 "reasons": [
-"Readout: gedatolisib Phase 3 VIKTORIA-1 Extended safety analysis (SABCS 2026 poster P4-13-25)",
-"Celcuity Inc."
+"Readout: Obecabtagene autoleucel (obe-cel) MRD response and cytopenia recovery (ASH 2026 oral)",
+"Autolus Therapeutics plc"
 ],
 "links": [
-"https://www.globenewswire.com/news-release/2026/11/30/3411918/0/en/celcuity-announces-multiple-presentations-at-the-2026-san-antonio-breast-cancer-symposium.html",
-"https://www.globenewswire.com/news-release/2026/11/30/3411918/0/en/celcuity-announces-multiple-presentations-at-the-2026-san-antonio-breast-cancer-symposium.html"
+"https://autolus.gcs-web.com/news-releases/news-release-details/autolus-therapeutics-present-clinical-data-updates-american-3",
+"https://autolus.gcs-web.com/news-releases/news-release-details/autolus-therapeutics-present-clinical-data-updates-american-3"
 ],
 "note": "",
 "sentiment": "",
-"ts": "2026-12-10T03:50:22.028632"
+"ts": "2026-12-11T22:41:24.048750"
 },
 {
-"ticker": "NVS",
+"ticker": "AZN",
 "price": null,
-"score": 90,
+"score": 85,
 "direction": "WATCH",
-"headline": "NVS FDA catalyst DECISION DAY \u00b7 2026-12-09",
+"headline": "AZN FDA catalyst T-1 \u00b7 2026-12-12",
 "reasons": [
-"Readout: ribociclib (Kisqali) + NSAI Phase 3 NATALEE Six-year efficacy by nodal status, SABCS\u2026",
-"Novartis Ag"
+"Readout: surovatamig Phase 1/2 SOUNDTRACK-E Safety and efficacy in R/R CLL/SLL (ASH 2026 oral #253)",
+"AstraZeneca/Alexion"
 ],
 "links": [
-"https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
-"https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html"
+"https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+"https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html"
 ],
 "note": "",
 "sentiment": "",
-"ts": "2026-12-09T19:44:19.450379"
+"ts": "2026-12-11T22:41:24.047104"
 },
 {
-"ticker": "JAZZ",
+"ticker": "ABBV",
 "price": null,
-"score": 90,
+"score": 85,
 "direction": "WATCH",
-"headline": "JAZZ FDA catalyst DECISION DAY \u00b7 2026-12-09",
+"headline": "ABBV FDA catalyst T-1 \u00b7 2026-12-12",
 "reasons": [
-"Readout: zanidatamab + tucatinib Phase Ib PRE-ISPY Results, SABCS 2026 poster spotlight PS3-9",
-"Jazz Pharmaceuticals plc"
+"Readout: etentamig + daratumumab Phase 2/3 ENTRUST-IFM/PETHEMA Preliminary results of the Phase 2\u2026",
+"AbbVie"
 ],
 "links": [
-"https://www.prnewswire.com/news-releases/jazz-pharmaceuticals-to-present-ziihera-zanidatamab-hrii-research-alongside-real-world-evidence-highlighting-unmet-needs-in-metastatic-breast-cancer-at-sabcs-2026-302953756.html",
-"https://www.prnewswire.com/news-releases/jazz-pharmaceuticals-to-present-ziihera-zanidatamab-hrii-research-alongside-real-world-evidence-highlighting-unmet-needs-in-metastatic-breast-cancer-at-sabcs-2026-302953756.html"
+"https://www.prnewswire.com/news-releases/abbvie-showcases-leadership-in-hematology-at-ash-2026-with-new-data-across-its-next-generation-blood-cancer-portfolio-302959116.html",
+"https://www.prnewswire.com/news-releases/abbvie-showcases-leadership-in-hematology-at-ash-2026-with-new-data-across-its-next-generation-blood-cancer-portfolio-302959116.html"
 ],
 "note": "",
 "sentiment": "",
-"ts": "2026-12-09T19:44:19.447006"
-},
-{
-"ticker": "ABCL",
-"price": null,
-"score": 90,
-"direction": "WATCH",
-"headline": "ABCL FDA catalyst DECISION DAY \u00b7 2026-12-09",
-"reasons": [
-"Readout: ABCL635 Phase 1/2 Efficacy and safety data incl. new first-week VMS data (SABCS 2026\u2026",
-"AbCellera Biologics Inc."
-],
-"links": [
-"https://www.businesswire.com/news/home/20261125371816/en/AbCellera-Announces-Presentation-of-Phase-12-Data-for-ABCL635-at-SABCS-2026",
-"https://www.businesswire.com/news/home/20261125371816/en/AbCellera-Announces-Presentation-of-Phase-12-Data-for-ABCL635-at-SABCS-2026"
-],
-"note": "",
-"sentiment": "",
-"ts": "2026-12-09T19:44:19.443437"
-},
-{
-"ticker": "PRQR",
-"price": null,
-"score": 90,
-"direction": "WATCH",
-"headline": "PRQR FDA catalyst DECISION DAY \u00b7 2026-12-09",
-"reasons": [
-"Readout: AX-0810 (NTCP-targeting RNA editing oligonucleotide) Phase 1 AX-0810 Cohort 3 data and\u2026",
-"ProQR Therapeutics N.V."
-],
-"links": [
-"https://www.globenewswire.com/news-release/2026/10/28/3390087/33039/en/proqr-to-present-clinical-and-preclinical-progress-from-ax-0810-and-ax-0811-at-upcoming-conferences.html",
-"https://www.globenewswire.com/news-release/2026/10/28/3390087/33039/en/proqr-to-present-clinical-and-preclinical-progress-from-ax-0810-and-ax-0811-at-upcoming-conferences.html"
-],
-"note": "",
-"sentiment": "",
-"ts": "2026-12-09T19:44:19.441576"
-},
-{
-"ticker": "DNTH",
-"price": null,
-"score": 90,
-"direction": "WATCH",
-"headline": "DNTH FDA catalyst DECISION DAY \u00b7 2026-12-09",
-"reasons": [
-"Readout: claseprubart MoMeNtum Phase 2 top-line results",
-"Dianthus Therapeutics, Inc."
-],
-"links": [
-"https://www.sec.gov/Archives/edgar/data/1690585/000169058526000051/dnth-ex99_1.htm",
-"https://www.globenewswire.com/news-release/2026/12/08/3417761/0/en/dianthus-therapeutics-to-host-conference-call-and-webcast-to-discuss-results-from-the-phase-2-momentum-trial-of-claseprubart-in-multifocal-motor-neuropathy-mmn.html"
-],
-"note": "",
-"sentiment": "",
-"ts": "2026-12-09T19:44:19.436357"
-},
-{
-"ticker": "MBX",
-"price": null,
-"score": 90,
-"direction": "WATCH",
-"headline": "MBX FDA catalyst DECISION DAY \u00b7 2026-12-09",
-"reasons": [
-"Readout: MBX 4291 (GLP-1/GIP co-agonist prodrug) Phase 1 MAD (Part C) Topline 12-week results",
-"MBX Biosciences, Inc."
-],
-"links": [
-"https://www.globenewswire.com/news-release/2026/12/09/3418083/0/en/mbx-biosciences-reports-positive-topline-12-week-results-from-ongoing-phase-1-trial-of-mbx-4291-in-adults-with-obesity-supporting-potential-for-once-monthly-dosing.html",
-"https://www.globenewswire.com/news-release/2026/12/08/3417760/0/en/mbx-biosciences-to-report-topline-12-week-results-from-ongoing-phase-1-trial-of-mbx-4291-in-adults-with-obesity-on-wednesday-december-9.html"
-],
-"note": "",
-"sentiment": "",
-"ts": "2026-12-09T19:44:19.432395"
-},
-{
-"ticker": "BSEM",
-"price": null,
-"score": 90,
-"direction": "WATCH",
-"headline": "BSEM FDA catalyst DECISION DAY \u00b7 2026-12-09",
-"reasons": [
-"Readout: VLU study topline (Innovations in Wound Healing meeting)",
-"BioStem Technologies, Inc."
-],
-"links": [
-"https://www.globenewswire.com/news-release/2026/12/09/3418081/0/en/biostem-technologies-announces-positive-top-line-results-from-multicenter-randomized-controlled-trial-of-bioretain-placental-allograft-in-venous-leg-ulcers.html",
-"https://www.globenewswire.com/news-release/2026/11/12/3402222/0/en/biostem-technologies-reports-third-quarter-2026-financial-results-grows-hospital-revenue-for-second-consecutive-quarter-as-customers-expand-use-of-portfolio.html"
-],
-"note": "",
-"sentiment": "",
-"ts": "2026-12-09T19:44:19.430098"
+"ts": "2026-12-11T22:41:24.039879"
 },
 {
 "ticker": "REGN",
@@ -338,6 +266,24 @@
 "note": "",
 "sentiment": "",
 "ts": "2026-12-11T06:17:41.394386"
+},
+{
+"ticker": "NVS",
+"price": null,
+"score": 85,
+"direction": "WATCH",
+"headline": "NVS FDA catalyst T-1 \u00b7 2026-12-12",
+"reasons": [
+"Readout: rapcabtagene autoleucel (YTB323) Phase 2 1-year follow-up, ASH 2026 poster #1922",
+"Novartis Ag"
+],
+"links": [
+"https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html",
+"https://www.globenewswire.com/news-release/2026/11/18/3405374/0/en/novartis-showcases-hematology-momentum-and-continued-breast-cancer-leadership-at-ash-and-sabcs.html"
+],
+"note": "",
+"sentiment": "",
+"ts": "2026-12-11T06:17:41.392878"
 },
 {
 "ticker": "LEGN",
@@ -466,24 +412,6 @@
 "ts": "2026-12-11T06:17:41.365904"
 },
 {
-"ticker": "JNJ",
-"price": null,
-"score": 85,
-"direction": "WATCH",
-"headline": "JNJ FDA catalyst T-1 \u00b7 2026-12-12",
-"reasons": [
-"Readout: ramantamig (trispecific antibody) + daratumumab + lenalidomide MajesTEC-5 Phase 2\u2026",
-"Johnson & Johnson"
-],
-"links": [
-"https://www.jnj.com/innovativemedicine/download/ASH-2026-abstract-chart",
-"https://www.jnj.com/innovativemedicine/download/ASH-2026-abstract-chart"
-],
-"note": "",
-"sentiment": "",
-"ts": "2026-12-11T06:17:41.355295"
-},
-{
 "ticker": "CTY",
 "price": null,
 "score": 85,
@@ -610,24 +538,6 @@
 "ts": "2026-12-11T06:17:41.336558"
 },
 {
-"ticker": "AUTL",
-"price": null,
-"score": 85,
-"direction": "WATCH",
-"headline": "AUTL FDA catalyst T-1 \u00b7 2026-12-12",
-"reasons": [
-"Readout: BCMA and BCMA/CD19 CAR-T UKMRA ALARIC, Phase 1 initial results, ASH poster",
-"Autolus Therapeutics plc"
-],
-"links": [
-"https://www.globenewswire.com/news-release/2026/11/04/3395437/0/en/autolus-therapeutics-to-present-clinical-data-updates-at-the-american-society-of-hematology-ash-annual-meeting-2026.html",
-"https://www.globenewswire.com/news-release/2026/11/04/3395437/0/en/autolus-therapeutics-to-present-clinical-data-updates-at-the-american-society-of-hematology-ash-annual-meeting-2026.html"
-],
-"note": "",
-"sentiment": "",
-"ts": "2026-12-11T06:17:41.334978"
-},
-{
 "ticker": "KPTI",
 "price": null,
 "score": 85,
@@ -737,29 +647,23 @@
 "note": "",
 "sentiment": "",
 "ts": "2026-12-11T06:17:41.416703"
-},
-{
-"ticker": "CORT",
-"price": null,
-"score": 75,
-"direction": "WATCH",
-"headline": "CORT FDA catalyst T-7 \u00b7 2026-12-17",
-"reasons": [
-"PDUFA: Relacorilant - (GRACE resubmission)",
-"Corcept Therapeutics Inc"
-],
-"links": [
-"https://www.pdufa.bio/pdufa/CORT-relacorilant",
-"https://www.sec.gov/Archives/edgar/data/1088856/000162828026050607/cort072926ex991pressrelease.htm"
-],
-"note": "",
-"sentiment": "",
-"ts": "2026-12-10T03:50:22.054842"
 }
 ],
 "filing": []
 },
 "catalysts": [
+{
+"ticker": "ATOS",
+"company": "Atossa Therapeutics, Inc.",
+"date": "2026-12-11",
+"days": 0,
+"type": "Readout",
+"name": "(Z)-endoxifen + elagolix / (Z)-endoxifen + abemaciclib I-SPY2 Phase 2 Select data, SABCS oral RF7-2",
+"cap": null,
+"runway": null,
+"median_move": null,
+"url": "https://www.prnewswire.com/news-releases/atossa-therapeutics-announces-four-z-endoxifen-abstracts-at-the-2026-san-antonio-breast-cancer-symposium-302954759.html"
+},
 {
 "ticker": "BCTX",
 "company": "BriaCell Therapeutics Corp.",
@@ -845,6 +749,42 @@
 "url": "https://www.globenewswire.com/news-release/2026/11/04/3395961/0/en/ascentage-pharma-to-present-data-from-multiple-trials-including-an-oral-presentation-of-apg-5918-at-ash-2026.html"
 },
 {
+"ticker": "ABBV",
+"company": "AbbVie",
+"date": "2026-12-12",
+"days": 1,
+"type": "Readout",
+"name": "ABBV-2001 (ISB 2001) Phase 1 TRIgnite-1 Updated dose escalation and dose expansion data\u2026",
+"cap": null,
+"runway": null,
+"median_move": null,
+"url": "https://www.prnewswire.com/news-releases/abbvie-showcases-leadership-in-hematology-at-ash-2026-with-new-data-across-its-next-generation-blood-cancer-portfolio-302959116.html"
+},
+{
+"ticker": "ABBV",
+"company": "AbbVie",
+"date": "2026-12-12",
+"days": 1,
+"type": "Readout",
+"name": "SIM0500 Phase 1 First-in-human global (dose-escalation phase) Initial results from the\u2026",
+"cap": null,
+"runway": null,
+"median_move": null,
+"url": "https://www.prnewswire.com/news-releases/abbvie-showcases-leadership-in-hematology-at-ash-2026-with-new-data-across-its-next-generation-blood-cancer-portfolio-302959116.html"
+},
+{
+"ticker": "ABBV",
+"company": "AbbVie",
+"date": "2026-12-12",
+"days": 1,
+"type": "Readout",
+"name": "etentamig + daratumumab Phase 2/3 ENTRUST-IFM/PETHEMA Preliminary results of the Phase 2\u2026",
+"cap": null,
+"runway": null,
+"median_move": null,
+"url": "https://www.prnewswire.com/news-releases/abbvie-showcases-leadership-in-hematology-at-ash-2026-with-new-data-across-its-next-generation-blood-cancer-portfolio-302959116.html"
+},
+{
 "ticker": "ADCT",
 "company": "ADC Therapeutics SA",
 "date": "2026-12-12",
@@ -903,6 +843,66 @@
 "runway": null,
 "median_move": null,
 "url": "https://www.globenewswire.com/news-release/2026/11/04/3395437/0/en/autolus-therapeutics-to-present-clinical-data-updates-at-the-american-society-of-hematology-ash-annual-meeting-2026.html"
+},
+{
+"ticker": "AUTL",
+"company": "Autolus Therapeutics plc",
+"date": "2026-12-12",
+"days": 1,
+"type": "Readout",
+"name": "Obecabtagene autoleucel (obe-cel) MRD response and cytopenia recovery (ASH 2026 oral)",
+"cap": null,
+"runway": null,
+"median_move": null,
+"url": "https://autolus.gcs-web.com/news-releases/news-release-details/autolus-therapeutics-present-clinical-data-updates-american-3"
+},
+{
+"ticker": "AZN",
+"company": "AstraZeneca/Alexion",
+"date": "2026-12-12",
+"days": 1,
+"type": "Readout",
+"name": "acalabrutinib (Calquence) + R-miniCHOP Phase 3 ARCHED Formal interim safety analysis\u2026",
+"cap": null,
+"runway": null,
+"median_move": null,
+"url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html"
+},
+{
+"ticker": "AZN",
+"company": "AstraZeneca/Alexion",
+"date": "2026-12-12",
+"days": 1,
+"type": "Readout",
+"name": "surovatamig (AZD0486) \u00b1 rituximab Phase 3 SOUNDTRACK-F1 safety run-in + Phase I\u2026",
+"cap": null,
+"runway": null,
+"median_move": null,
+"url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html"
+},
+{
+"ticker": "AZN",
+"company": "AstraZeneca/Alexion",
+"date": "2026-12-12",
+"days": 1,
+"type": "Readout",
+"name": "vemzatatug vedotin (AZD0305) Phase I/II study Safety and preliminary efficacy,\u2026",
+"cap": null,
+"runway": null,
+"median_move": null,
+"url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html"
+},
+{
+"ticker": "AZN",
+"company": "AstraZeneca/Alexion",
+"date": "2026-12-12",
+"days": 1,
+"type": "Readout",
+"name": "surovatamig Phase 1/2 SOUNDTRACK-E Safety and efficacy in R/R CLL/SLL (ASH 2026 oral #253)",
+"cap": null,
+"runway": null,
+"median_move": null,
+"url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html"
 },
 {
 "ticker": "BEAM",
@@ -1241,6 +1241,42 @@
 "url": "https://www.jnj.com/innovativemedicine/download/ASH-2026-abstract-chart"
 },
 {
+"ticker": "JNJ",
+"company": "Johnson & Johnson",
+"date": "2026-12-12",
+"days": 1,
+"type": "Readout",
+"name": "teclistamab + talquetamab Phase 3 MonumenTAL-6 Primary analysis (ASH 2026 oral #0426)",
+"cap": null,
+"runway": null,
+"median_move": null,
+"url": "https://www.jnj.com/innovativemedicine/download/ASH-2026-abstract-chart"
+},
+{
+"ticker": "JNJ",
+"company": "Johnson & Johnson",
+"date": "2026-12-12",
+"days": 1,
+"type": "Readout",
+"name": "daratumumab + VRd Phase 3 PERSEUS MRD-guided maintenance discontinuation (ASH oral #0111)",
+"cap": null,
+"runway": null,
+"median_move": null,
+"url": "https://www.jnj.com/innovativemedicine/download/ASH-2026-abstract-chart"
+},
+{
+"ticker": "JNJ",
+"company": "Johnson & Johnson",
+"date": "2026-12-12",
+"days": 1,
+"type": "Readout",
+"name": "daratumumab Phase 3 AQUILA Final analyses of survival outcomes (ASH 2026 oral #0112)",
+"cap": null,
+"runway": null,
+"median_move": null,
+"url": "https://www.jnj.com/innovativemedicine/download/ASH-2026-abstract-chart"
+},
+{
 "ticker": "KPTI",
 "company": "Karyopharm Therapeutics Inc.",
 "date": "2026-12-12",
@@ -1311,6 +1347,18 @@
 "runway": null,
 "median_move": null,
 "url": "https://www.globenewswire.com/news-release/2026/11/04/3395361/0/en/legend-biotech-to-showcase-carvykti-leadership-and-next-generation-cell-therapy-innovation-at-ash-2026.html"
+},
+{
+"ticker": "LLY",
+"company": "ELI LILLY & Co",
+"date": "2026-12-12",
+"days": 1,
+"type": "Readout",
+"name": "LY5830966 (formerly AJ1-11095) Phase 1 dose escalation and expansion Updated Phase 1\u2026",
+"cap": null,
+"runway": null,
+"median_move": null,
+"url": "https://www.prnewswire.com/news-releases/lilly-showcases-growing-hematology-portfolio-with-new-results-for-jaypirca-pirtobrutinib-across-cll-settings-and-updated-data-for-first-in-class-type-ii-jak2-inhibitor-at-2026-ash-annual-meeting-302954598.html"
 },
 {
 "ticker": "LYEL",
@@ -1625,6 +1673,30 @@
 "url": "https://www.prnewswire.com/news-releases/actinium-pharmaceuticals-announces-ash-2026-abstract-highlighting-long-term-results-of-actimab-a-in-combination-with-clag-m-in-relapsed-or-refractory-aml-302928605.html"
 },
 {
+"ticker": "AZN",
+"company": "AstraZeneca/Alexion",
+"date": "2026-12-13",
+"days": 2,
+"type": "Readout",
+"name": "acalabrutinib (Calquence) + venetoclax Phase 3 MAJIC Interim results vs venetoclax +\u2026",
+"cap": null,
+"runway": null,
+"median_move": null,
+"url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html"
+},
+{
+"ticker": "AZN",
+"company": "AstraZeneca/Alexion",
+"date": "2026-12-13",
+"days": 2,
+"type": "Readout",
+"name": "acalabrutinib (Calquence) + venetoclax \u00b1 obinutuzumab Phase 3 AMPLIFY 5-year follow-up\u2026",
+"cap": null,
+"runway": null,
+"median_move": null,
+"url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html"
+},
+{
 "ticker": "BMY",
 "company": "Bristol-Myers Squibb Company",
 "date": "2026-12-13",
@@ -1781,6 +1853,18 @@
 "url": "https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/"
 },
 {
+"ticker": "GILD",
+"company": "Gilead Sciences, Inc.",
+"date": "2026-12-13",
+"days": 2,
+"type": "Readout",
+"name": "gamgertamig (CM336/OM336) Phase 1b initial clinical experience (ASH 2026 poster #3008)",
+"cap": null,
+"runway": null,
+"median_move": null,
+"url": "https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/"
+},
+{
 "ticker": "GMAB",
 "company": "Genmab A/S",
 "date": "2026-12-13",
@@ -1853,6 +1937,30 @@
 "url": "https://www.jnj.com/innovativemedicine/download/ASH-2026-abstract-chart"
 },
 {
+"ticker": "JNJ",
+"company": "Johnson & Johnson",
+"date": "2026-12-13",
+"days": 2,
+"type": "Readout",
+"name": "daratumumab SC + lenalidomide AURIGA Final efficacy and safety (ASH 2026 poster #4028)",
+"cap": null,
+"runway": null,
+"median_move": null,
+"url": "https://www.jnj.com/innovativemedicine/download/ASH-2026-abstract-chart"
+},
+{
+"ticker": "JNJ",
+"company": "Johnson & Johnson",
+"date": "2026-12-13",
+"days": 2,
+"type": "Readout",
+"name": "nipocalimab Phase 2/3 ENERGY Open-label period results (ASH 2026 poster #2866)",
+"cap": null,
+"runway": null,
+"median_move": null,
+"url": "https://www.jnj.com/innovativemedicine/download/ASH-2026-abstract-chart"
+},
+{
 "ticker": "KPTI",
 "company": "Karyopharm Therapeutics Inc.",
 "date": "2026-12-13",
@@ -1899,6 +2007,30 @@
 "runway": null,
 "median_move": null,
 "url": "https://www.globenewswire.com/news-release/2026/11/04/3395361/0/en/legend-biotech-to-showcase-carvykti-leadership-and-next-generation-cell-therapy-innovation-at-ash-2026.html"
+},
+{
+"ticker": "LLY",
+"company": "ELI LILLY & Co",
+"date": "2026-12-13",
+"days": 2,
+"type": "Readout",
+"name": "Jaypirca (pirtobrutinib) Phase 3 BRUIN CLL-313 Final overall survival results (ASH 2026\u2026",
+"cap": null,
+"runway": null,
+"median_move": null,
+"url": "https://www.prnewswire.com/news-releases/lilly-showcases-growing-hematology-portfolio-with-new-results-for-jaypirca-pirtobrutinib-across-cll-settings-and-updated-data-for-first-in-class-type-ii-jak2-inhibitor-at-2026-ash-annual-meeting-302954598.html"
+},
+{
+"ticker": "LLY",
+"company": "ELI LILLY & Co",
+"date": "2026-12-13",
+"days": 2,
+"type": "Readout",
+"name": "Jaypirca (pirtobrutinib) Phase 3 BRUIN CLL-322 Efficacy and safety in patients with one\u2026",
+"cap": null,
+"runway": null,
+"median_move": null,
+"url": "https://www.prnewswire.com/news-releases/lilly-showcases-growing-hematology-portfolio-with-new-results-for-jaypirca-pirtobrutinib-across-cll-settings-and-updated-data-for-first-in-class-type-ii-jak2-inhibitor-at-2026-ash-annual-meeting-302954598.html"
 },
 {
 "ticker": "NRIX",
@@ -2093,6 +2225,18 @@
 "url": "https://www.globenewswire.com/news-release/2026/11/04/3395961/0/en/ascentage-pharma-to-present-data-from-multiple-trials-including-an-oral-presentation-of-apg-5918-at-ash-2026.html"
 },
 {
+"ticker": "ABBV",
+"company": "AbbVie",
+"date": "2026-12-14",
+"days": 3,
+"type": "Readout",
+"name": "venetoclax Phase 2 VENETIAN Primary analysis of debulking and/or ramp-up strategies for\u2026",
+"cap": null,
+"runway": null,
+"median_move": null,
+"url": "https://www.prnewswire.com/news-releases/abbvie-showcases-leadership-in-hematology-at-ash-2026-with-new-data-across-its-next-generation-blood-cancer-portfolio-302959116.html"
+},
+{
 "ticker": "ADCT",
 "company": "ADC Therapeutics SA",
 "date": "2026-12-14",
@@ -2175,6 +2319,54 @@
 "runway": null,
 "median_move": null,
 "url": "https://ir.arvinas.com/news-releases/news-release-details/arvinas-present-preliminary-clinical-data-early-monotherapy-dose"
+},
+{
+"ticker": "AZN",
+"company": "AstraZeneca/Alexion",
+"date": "2026-12-14",
+"days": 3,
+"type": "Readout",
+"name": "AZD0120 Phase 1 DURGA-2 First results, safety and preliminary efficacy (ASH 2026 oral\u2026",
+"cap": null,
+"runway": null,
+"median_move": null,
+"url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html"
+},
+{
+"ticker": "AZN",
+"company": "AstraZeneca/Alexion",
+"date": "2026-12-14",
+"days": 3,
+"type": "Readout",
+"name": "acalabrutinib (Calquence) + rituximab Phase 2 CARAMEL Primary analysis (ASH 2026 oral\u2026",
+"cap": null,
+"runway": null,
+"median_move": null,
+"url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html"
+},
+{
+"ticker": "AZN",
+"company": "AstraZeneca/Alexion",
+"date": "2026-12-14",
+"days": 3,
+"type": "Readout",
+"name": "acalabrutinib (Calquence) + venetoclax + rituximab Phase 2 TrAVeRse Updated results,\u2026",
+"cap": null,
+"runway": null,
+"median_move": null,
+"url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html"
+},
+{
+"ticker": "AZN",
+"company": "AstraZeneca/Alexion",
+"date": "2026-12-14",
+"days": 3,
+"type": "Readout",
+"name": "surovatamig Phase 1 First-in-human study Phase I data supporting the recommended Phase\u2026",
+"cap": null,
+"runway": null,
+"median_move": null,
+"url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html"
 },
 {
 "ticker": "BMY",
@@ -2453,6 +2645,18 @@
 "url": "https://ir.lyell.com/news-releases/news-release-details/lyell-immunopharma-present-positive-updated-ronde-cel-data-more"
 },
 {
+"ticker": "MOLN",
+"company": "Molecular Partners AG",
+"date": "2026-12-14",
+"days": 3,
+"type": "Readout",
+"name": "MP0533 Phase 1/2a dose escalation (completed) results (ASH 2026 poster)",
+"cap": null,
+"runway": null,
+"median_move": null,
+"url": "https://investors.molecularpartners.com/news-releases/news-release-details/molecular-partners-launches-pentrix-bio-advance-mp0533-acute"
+},
+{
 "ticker": "NVS",
 "company": "Novartis Ag",
 "date": "2026-12-14",
@@ -2681,6 +2885,18 @@
 "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=694860"
 },
 {
+"ticker": "IRON",
+"company": "Disc Medicine, Inc.",
+"date": "2026-12-15",
+"days": 4,
+"type": "Readout",
+"name": "bitopertin Phase 3 APOLLO Topline results and additional analyses (ASH 2026 LBA-3)",
+"cap": null,
+"runway": null,
+"median_move": null,
+"url": "https://ir.discmedicine.com/news-releases/news-release-details/disc-medicine-announces-late-breaking-oral-presentation"
+},
+{
 "ticker": "RZLT",
 "company": "Rezolute, Inc.",
 "date": "2026-12-16",
@@ -2691,18 +2907,6 @@
 "runway": null,
 "median_move": null,
 "url": "https://www.globenewswire.com/news-release/2026/12/09/3418132/0/en/rezolute-to-host-conference-call-to-review-topline-results-from-the-phase-3-uplift-study-in-tumor-hyperinsulinism.html"
-},
-{
-"ticker": "CORT",
-"company": "Corcept Therapeutics Inc",
-"date": "2026-12-17",
-"days": 6,
-"type": "PDUFA",
-"name": "Relacorilant - (GRACE resubmission)",
-"cap": 8130520470.0,
-"runway": null,
-"median_move": null,
-"url": "https://www.pdufa.bio/pdufa/CORT-relacorilant"
 },
 {
 "ticker": "CAMRF",
@@ -2766,5 +2970,16 @@
 }
 ],
 "scorecard": [],
-"scan_stats": {}
+"scan_stats": {
+"Undervalued + Insider Buying": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-11T22:41"
+},
+"Recent Insider Buying": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-11T22:41"
+}
+}
 }

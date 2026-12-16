@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T10:26+00:00",
+"updated": "2026-12-16T01:45+00:00",
 "market_open": false,
 "counts": {
 "breakout": 0,
@@ -15,6 +15,24 @@
 "exhaustion": [],
 "badnews": [],
 "catalyst": [
+{
+"ticker": "RZLT",
+"price": null,
+"score": 90,
+"direction": "WATCH",
+"headline": "RZLT FDA catalyst DECISION DAY \u00b7 2026-12-16",
+"reasons": [
+"Readout: ersodetug Phase 3 upLIFT Topline results of the completed study, incl. primary endpoint\u2026",
+"Rezolute, Inc."
+],
+"links": [
+"https://www.globenewswire.com/news-release/2026/12/09/3418132/0/en/rezolute-to-host-conference-call-to-review-topline-results-from-the-phase-3-uplift-study-in-tumor-hyperinsulinism.html",
+"https://www.globenewswire.com/news-release/2026/12/09/3418132/0/en/rezolute-to-host-conference-call-to-review-topline-results-from-the-phase-3-uplift-study-in-tumor-hyperinsulinism.html"
+],
+"note": "",
+"sentiment": "",
+"ts": "2026-12-16T01:45:39.723700"
+},
 {
 "ticker": "IRON",
 "price": null,
@@ -628,24 +646,6 @@
 "ts": "2026-12-14T23:58:24.132404"
 },
 {
-"ticker": "RZLT",
-"price": null,
-"score": 85,
-"direction": "WATCH",
-"headline": "RZLT FDA catalyst T-1 \u00b7 2026-12-16",
-"reasons": [
-"Readout: ersodetug Phase 3 upLIFT Topline results of the completed study, incl. primary endpoint\u2026",
-"Rezolute, Inc."
-],
-"links": [
-"https://www.globenewswire.com/news-release/2026/12/09/3418132/0/en/rezolute-to-host-conference-call-to-review-topline-results-from-the-phase-3-uplift-study-in-tumor-hyperinsulinism.html",
-"https://www.globenewswire.com/news-release/2026/12/09/3418132/0/en/rezolute-to-host-conference-call-to-review-topline-results-from-the-phase-3-uplift-study-in-tumor-hyperinsulinism.html"
-],
-"note": "",
-"sentiment": "",
-"ts": "2026-12-15T10:26:25.975314"
-},
-{
 "ticker": "MLYS",
 "price": null,
 "score": 75,
@@ -670,22 +670,10 @@
 },
 "catalysts": [
 {
-"ticker": "IRON",
-"company": "Disc Medicine, Inc.",
-"date": "2026-12-15",
-"days": 0,
-"type": "Readout",
-"name": "bitopertin Phase 3 APOLLO Topline results and additional analyses (ASH 2026 LBA-3)",
-"cap": null,
-"runway": null,
-"median_move": null,
-"url": "https://ir.discmedicine.com/news-releases/news-release-details/disc-medicine-announces-late-breaking-oral-presentation"
-},
-{
 "ticker": "RZLT",
 "company": "Rezolute, Inc.",
 "date": "2026-12-16",
-"days": 1,
+"days": 0,
 "type": "Readout",
 "name": "ersodetug Phase 3 upLIFT Topline results of the completed study, incl. primary endpoint\u2026",
 "cap": null,
@@ -697,7 +685,7 @@
 "ticker": "CAMRF",
 "company": "Camurus AB",
 "date": "2026-12-18",
-"days": 3,
+"days": 2,
 "type": "PDUFA",
 "name": "CAM2029 (octreotide) - acromegaly (NDA resubmission)",
 "cap": 4278854130.0,
@@ -709,7 +697,7 @@
 "ticker": "RHHBY",
 "company": "Roche Holding AG",
 "date": "2026-12-18",
-"days": 3,
+"days": 2,
 "type": "PDUFA",
 "name": "Giredestrant (+ everolimus)",
 "cap": 386253247226.0,
@@ -721,10 +709,10 @@
 "ticker": "HNSBF",
 "company": "Hansa Biopharma AB",
 "date": "2026-12-19",
-"days": 4,
+"days": 3,
 "type": "PDUFA",
 "name": "Imlifidase - kidney transplant desensitization (BLA)",
-"cap": 328024958.0,
+"cap": 319148650.0,
 "runway": null,
 "median_move": null,
 "url": "https://www.pdufa.bio/pdufa/HNSBF-imlifidase"
@@ -733,10 +721,10 @@
 "ticker": "MLYS",
 "company": "Mineralys Therapeutics, Inc.",
 "date": "2026-12-22",
-"days": 7,
+"days": 6,
 "type": "PDUFA",
 "name": "Lorundrostat",
-"cap": 1238913731.0,
+"cap": 1172495845.0,
 "runway": 56.8,
 "median_move": 0.0,
 "url": "https://www.pdufa.bio/pdufa/MLYS-lorundrostat"
@@ -745,10 +733,10 @@
 "ticker": "GILD",
 "company": "Gilead Sciences, Inc.",
 "date": "2026-12-23",
-"days": 8,
+"days": 7,
 "type": "PDUFA",
 "name": "Anito-cel (anitocabtagene autoleucel)",
-"cap": 212804896004.0,
+"cap": 191545492160.0,
 "runway": null,
 "median_move": null,
 "url": "https://www.pdufa.bio/pdufa/GILD-anito-cel"
@@ -757,10 +745,10 @@
 "ticker": "PRAX",
 "company": "Praxis Precision Medicines Inc.",
 "date": "2026-12-27",
-"days": 12,
+"days": 11,
 "type": "PDUFA",
 "name": "Relutrigine (PRAX-562) - (EMBOLD)",
-"cap": 10442141170.0,
+"cap": 10863371073.0,
 "runway": 33.4,
 "median_move": 0.02,
 "url": "https://www.pdufa.bio/pdufa/PRAX-relutrigine"
@@ -769,26 +757,27 @@
 "ticker": "VTRS",
 "company": "Viatris Inc.",
 "date": "2026-12-27",
-"days": 12,
+"days": 11,
 "type": "PDUFA",
 "name": "MR-107A-02 (fast-acting meloxicam)",
-"cap": 23146920979.0,
+"cap": 21794104398.0,
 "runway": null,
 "median_move": null,
 "url": "https://www.pdufa.bio/pdufa/VTRS-mr-107a-02"
+},
+{
+"ticker": "COGT",
+"company": "Cogent Biosciences",
+"date": "2026-12-30",
+"days": 14,
+"type": "PDUFA",
+"name": "Bezuclastinib (CGT9486) - (SUMMIT)",
+"cap": 4593441600.0,
+"runway": 36.5,
+"median_move": -0.04,
+"url": "https://www.pdufa.bio/pdufa/COGT-bezuclastinib-summit"
 }
 ],
 "scorecard": [],
-"scan_stats": {
-"Undervalued + Insider Buying": {
-"rows": 0,
-"alerts": 0,
-"at": "2026-12-15T10:26"
-},
-"Recent Insider Buying": {
-"rows": 0,
-"alerts": 0,
-"at": "2026-12-15T10:26"
-}
-}
+"scan_stats": {}
 }

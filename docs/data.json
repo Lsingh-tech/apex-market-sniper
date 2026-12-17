@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-17T12:07+00:00",
-"market_open": false,
+"updated": "2026-12-17T18:10+00:00",
+"market_open": true,
 "counts": {
 "breakout": 0,
 "undervalued": 0,
 "exhaustion": 0,
 "badnews": 0,
-"catalyst": 6,
+"catalyst": 4,
 "filing": 0
 },
 "modules": {
@@ -52,24 +52,6 @@
 "ts": "2026-12-16T16:30:15.184868"
 },
 {
-"ticker": "RZLT",
-"price": null,
-"score": 90,
-"direction": "WATCH",
-"headline": "RZLT FDA catalyst DECISION DAY \u00b7 2026-12-16",
-"reasons": [
-"Readout: ersodetug Phase 3 upLIFT Topline results of the completed study, incl. primary endpoint\u2026",
-"Rezolute, Inc."
-],
-"links": [
-"https://www.globenewswire.com/news-release/2026/12/09/3418132/0/en/rezolute-to-host-conference-call-to-review-topline-results-from-the-phase-3-uplift-study-in-tumor-hyperinsulinism.html",
-"https://www.globenewswire.com/news-release/2026/12/09/3418132/0/en/rezolute-to-host-conference-call-to-review-topline-results-from-the-phase-3-uplift-study-in-tumor-hyperinsulinism.html"
-],
-"note": "",
-"sentiment": "",
-"ts": "2026-12-16T01:45:39.723700"
-},
-{
 "ticker": "CAMRF",
 "price": null,
 "score": 85,
@@ -105,24 +87,6 @@
 "note": "",
 "sentiment": "",
 "ts": "2026-12-17T01:52:43.535783"
-},
-{
-"ticker": "GILD",
-"price": null,
-"score": 75,
-"direction": "WATCH",
-"headline": "GILD FDA catalyst T-7 \u00b7 2026-12-23",
-"reasons": [
-"PDUFA: Anito-cel (anitocabtagene autoleucel)",
-"Gilead Sciences, Inc."
-],
-"links": [
-"https://www.pdufa.bio/pdufa/GILD-anito-cel",
-"https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/"
-],
-"note": "",
-"sentiment": "",
-"ts": "2026-12-16T01:45:39.726637"
 }
 ],
 "filing": []
@@ -227,15 +191,40 @@
 ],
 "scorecard": [],
 "scan_stats": {
-"Undervalued + Insider Buying": {
+"ATH Breakout Watch": {
 "rows": 0,
 "alerts": 0,
-"at": "2026-12-17T12:07"
+"at": "2026-12-17T18:09"
 },
-"Recent Insider Buying": {
+"New 52W High (confirmed)": {
 "rows": 0,
 "alerts": 0,
-"at": "2026-12-17T12:07"
+"at": "2026-12-17T18:09"
+},
+"Exhaustion / Short Setup": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-17T18:10"
+},
+"Overbought Signal": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-17T18:10"
+},
+"Earnings Gap Down": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-17T18:10"
+},
+"Analyst Downgrades": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-17T18:10"
+},
+"Top Losers (news check)": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-17T18:10"
 }
 }
 }

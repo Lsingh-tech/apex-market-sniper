@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T01:52+00:00",
+"updated": "2026-12-17T12:07+00:00",
 "market_open": false,
 "counts": {
 "breakout": 0,
@@ -159,7 +159,7 @@
 "days": 2,
 "type": "PDUFA",
 "name": "Imlifidase - kidney transplant desensitization (BLA)",
-"cap": 319148650.0,
+"cap": 314161952.0,
 "runway": null,
 "median_move": null,
 "url": "https://www.pdufa.bio/pdufa/HNSBF-imlifidase"
@@ -171,7 +171,7 @@
 "days": 5,
 "type": "PDUFA",
 "name": "Lorundrostat",
-"cap": 1172495845.0,
+"cap": 1142386435.0,
 "runway": 56.8,
 "median_move": 0.0,
 "url": "https://www.pdufa.bio/pdufa/MLYS-lorundrostat"
@@ -183,7 +183,7 @@
 "days": 6,
 "type": "PDUFA",
 "name": "Anito-cel (anitocabtagene autoleucel)",
-"cap": 191545492160.0,
+"cap": 192550166437.0,
 "runway": null,
 "median_move": null,
 "url": "https://www.pdufa.bio/pdufa/GILD-anito-cel"
@@ -207,7 +207,7 @@
 "days": 10,
 "type": "PDUFA",
 "name": "MR-107A-02 (fast-acting meloxicam)",
-"cap": 21794104398.0,
+"cap": 22115111722.0,
 "runway": null,
 "median_move": null,
 "url": "https://www.pdufa.bio/pdufa/VTRS-mr-107a-02"
@@ -219,12 +219,23 @@
 "days": 13,
 "type": "PDUFA",
 "name": "Bezuclastinib (CGT9486) - (SUMMIT)",
-"cap": 4593441600.0,
+"cap": 4536023580.0,
 "runway": 36.5,
 "median_move": -0.04,
 "url": "https://www.pdufa.bio/pdufa/COGT-bezuclastinib-summit"
 }
 ],
 "scorecard": [],
-"scan_stats": {}
+"scan_stats": {
+"Undervalued + Insider Buying": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-17T12:07"
+},
+"Recent Insider Buying": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-17T12:07"
+}
+}
 }

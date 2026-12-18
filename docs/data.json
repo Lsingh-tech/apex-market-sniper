@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-18T01:16+00:00",
+"updated": "2026-12-18T11:48+00:00",
 "market_open": false,
 "counts": {
 "breakout": 0,
 "undervalued": 0,
 "exhaustion": 0,
 "badnews": 0,
-"catalyst": 5,
+"catalyst": 3,
 "filing": 0
 },
 "modules": {
@@ -51,42 +51,6 @@
 "note": "",
 "sentiment": "",
 "ts": "2026-12-18T01:16:58.315877"
-},
-{
-"ticker": "KRYS",
-"price": null,
-"score": 90,
-"direction": "WATCH",
-"headline": "KRYS FDA catalyst DECISION DAY \u00b7 2026-12-16",
-"reasons": [
-"Readout: KB111 HALITE-1 Interim results",
-"Krystal Biotech, Inc."
-],
-"links": [
-"https://ir.krystalbio.com/news-releases/news-release-details/krystal-biotech-announces-positive-clinical-results",
-"https://www.globenewswire.com/news-release/2026/11/02/3392990/0/en/krystal-biotech-announces-third-quarter-2026-financial-and-operating-results.html"
-],
-"note": "",
-"sentiment": "",
-"ts": "2026-12-16T16:30:15.186815"
-},
-{
-"ticker": "BCRX",
-"price": null,
-"score": 90,
-"direction": "WATCH",
-"headline": "BCRX FDA catalyst DECISION DAY \u00b7 2026-12-16",
-"reasons": [
-"Readout: BCX17725 Phase 1 (Part 4, patients) Initial patient data",
-"BioCryst Pharmaceuticals, Inc."
-],
-"links": [
-"https://ir.biocryst.com/news-releases/news-release-details/biocryst-reports-positive-early-clinical-data-ongoing-study",
-"https://www.globenewswire.com/news-release/2026/12/14/3421189/29446/en/biocryst-to-host-conference-call-to-report-early-clinical-data-from-the-ongoing-study-of-bcx17725-in-netherton-syndrome-on-december-16.html"
-],
-"note": "",
-"sentiment": "",
-"ts": "2026-12-16T16:30:15.184868"
 },
 {
 "ticker": "HNSBF",
@@ -208,5 +172,16 @@
 }
 ],
 "scorecard": [],
-"scan_stats": {}
+"scan_stats": {
+"Undervalued + Insider Buying": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-18T11:48"
+},
+"Recent Insider Buying": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-18T11:48"
+}
+}
 }

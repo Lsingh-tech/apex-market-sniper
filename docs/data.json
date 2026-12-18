@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-17T21:59+00:00",
+"updated": "2026-12-18T01:16+00:00",
 "market_open": false,
 "counts": {
 "breakout": 0,
 "undervalued": 0,
 "exhaustion": 0,
 "badnews": 0,
-"catalyst": 4,
+"catalyst": 5,
 "filing": 0
 },
 "modules": {
@@ -15,6 +15,43 @@
 "exhaustion": [],
 "badnews": [],
 "catalyst": [
+{
+"ticker": "CAMRF",
+"price": null,
+"score": 90,
+"direction": "WATCH",
+"headline": "CAMRF FDA catalyst DECISION DAY \u00b7 2026-12-18",
+"reasons": [
+"PDUFA: CAM2029 (octreotide) - acromegaly (NDA resubmission)",
+"Camurus AB"
+],
+"links": [
+"https://www.pdufa.bio/pdufa/CAMRF-cam2029-acromegaly",
+"https://www.camurus.com/media/press-releases/2026/camurus-nda-resubmission-for-cam2029-in-acromegaly-accepted-for-review-by-the-us-fda/"
+],
+"note": "",
+"sentiment": "",
+"ts": "2026-12-18T01:16:58.318088"
+},
+{
+"ticker": "RHHBY",
+"price": null,
+"score": 90,
+"direction": "WATCH",
+"headline": "RHHBY FDA catalyst DECISION DAY \u00b7 2026-12-18",
+"reasons": [
+"PDUFA: Giredestrant (+ everolimus)",
+"Roche Holding AG",
+"similar events: median move +0%"
+],
+"links": [
+"https://www.pdufa.bio/fda-decision/RHHBY-2026-11-16",
+"https://www.gene.com/media/press-releases/15100/2026-02-19/fda-accepts-new-drug-application-for-gen"
+],
+"note": "",
+"sentiment": "",
+"ts": "2026-12-18T01:16:58.315877"
+},
 {
 "ticker": "KRYS",
 "price": null,
@@ -52,41 +89,22 @@
 "ts": "2026-12-16T16:30:15.184868"
 },
 {
-"ticker": "CAMRF",
+"ticker": "HNSBF",
 "price": null,
 "score": 85,
 "direction": "WATCH",
-"headline": "CAMRF FDA catalyst T-1 \u00b7 2026-12-18",
+"headline": "HNSBF FDA catalyst T-1 \u00b7 2026-12-19",
 "reasons": [
-"PDUFA: CAM2029 (octreotide) - acromegaly (NDA resubmission)",
-"Camurus AB"
+"PDUFA: Imlifidase - kidney transplant desensitization (BLA)",
+"Hansa Biopharma AB"
 ],
 "links": [
-"https://www.pdufa.bio/pdufa/CAMRF-cam2029-acromegaly",
-"https://www.camurus.com/media/press-releases/2026/camurus-nda-resubmission-for-cam2029-in-acromegaly-accepted-for-review-by-the-us-fda/"
+"https://www.pdufa.bio/pdufa/HNSBF-imlifidase",
+"https://www.hansabiopharma.com/files/Main/1219/4317024/2026-03-04-bla-fda-pdufa-dec-imlifidase-pr-eng-final.pdf"
 ],
 "note": "",
 "sentiment": "",
-"ts": "2026-12-17T01:52:43.540251"
-},
-{
-"ticker": "RHHBY",
-"price": null,
-"score": 85,
-"direction": "WATCH",
-"headline": "RHHBY FDA catalyst T-1 \u00b7 2026-12-18",
-"reasons": [
-"PDUFA: Giredestrant (+ everolimus)",
-"Roche Holding AG",
-"similar events: median move +0%"
-],
-"links": [
-"https://www.pdufa.bio/fda-decision/RHHBY-2026-11-16",
-"https://www.gene.com/media/press-releases/15100/2026-02-19/fda-accepts-new-drug-application-for-gen"
-],
-"note": "",
-"sentiment": "",
-"ts": "2026-12-17T01:52:43.535783"
+"ts": "2026-12-18T01:16:58.320223"
 }
 ],
 "filing": []
@@ -96,7 +114,7 @@
 "ticker": "CAMRF",
 "company": "Camurus AB",
 "date": "2026-12-18",
-"days": 1,
+"days": 0,
 "type": "PDUFA",
 "name": "CAM2029 (octreotide) - acromegaly (NDA resubmission)",
 "cap": 4278854130.0,
@@ -108,7 +126,7 @@
 "ticker": "RHHBY",
 "company": "Roche Holding AG",
 "date": "2026-12-18",
-"days": 1,
+"days": 0,
 "type": "PDUFA",
 "name": "Giredestrant (+ everolimus)",
 "cap": 386253247226.0,
@@ -120,7 +138,7 @@
 "ticker": "HNSBF",
 "company": "Hansa Biopharma AB",
 "date": "2026-12-19",
-"days": 2,
+"days": 1,
 "type": "PDUFA",
 "name": "Imlifidase - kidney transplant desensitization (BLA)",
 "cap": 314161952.0,
@@ -132,7 +150,7 @@
 "ticker": "MLYS",
 "company": "Mineralys Therapeutics, Inc.",
 "date": "2026-12-22",
-"days": 5,
+"days": 4,
 "type": "PDUFA",
 "name": "Lorundrostat",
 "cap": 1142386435.0,
@@ -144,7 +162,7 @@
 "ticker": "GILD",
 "company": "Gilead Sciences, Inc.",
 "date": "2026-12-23",
-"days": 6,
+"days": 5,
 "type": "PDUFA",
 "name": "Anito-cel (anitocabtagene autoleucel)",
 "cap": 192550166437.0,
@@ -156,7 +174,7 @@
 "ticker": "PRAX",
 "company": "Praxis Precision Medicines Inc.",
 "date": "2026-12-27",
-"days": 10,
+"days": 9,
 "type": "PDUFA",
 "name": "Relutrigine (PRAX-562) - (EMBOLD)",
 "cap": 10863371073.0,
@@ -168,7 +186,7 @@
 "ticker": "VTRS",
 "company": "Viatris Inc.",
 "date": "2026-12-27",
-"days": 10,
+"days": 9,
 "type": "PDUFA",
 "name": "MR-107A-02 (fast-acting meloxicam)",
 "cap": 22115111722.0,
@@ -180,7 +198,7 @@
 "ticker": "COGT",
 "company": "Cogent Biosciences",
 "date": "2026-12-30",
-"days": 13,
+"days": 12,
 "type": "PDUFA",
 "name": "Bezuclastinib (CGT9486) - (SUMMIT)",
 "cap": 4536023580.0,

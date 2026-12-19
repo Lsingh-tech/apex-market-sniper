@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T21:29+00:00",
+"updated": "2026-12-19T00:49+00:00",
 "market_open": false,
 "counts": {
 "breakout": 0,
@@ -15,6 +15,24 @@
 "exhaustion": [],
 "badnews": [],
 "catalyst": [
+{
+"ticker": "HNSBF",
+"price": null,
+"score": 90,
+"direction": "WATCH",
+"headline": "HNSBF FDA catalyst DECISION DAY \u00b7 2026-12-19",
+"reasons": [
+"PDUFA: Imlifidase - kidney transplant desensitization (BLA)",
+"Hansa Biopharma AB"
+],
+"links": [
+"https://www.pdufa.bio/pdufa/HNSBF-imlifidase",
+"https://www.hansabiopharma.com/files/Main/1219/4317024/2026-03-04-bla-fda-pdufa-dec-imlifidase-pr-eng-final.pdf"
+],
+"note": "",
+"sentiment": "",
+"ts": "2026-12-19T00:49:56.965040"
+},
 {
 "ticker": "CAMRF",
 "price": null,
@@ -51,58 +69,16 @@
 "note": "",
 "sentiment": "",
 "ts": "2026-12-18T01:16:58.315877"
-},
-{
-"ticker": "HNSBF",
-"price": null,
-"score": 85,
-"direction": "WATCH",
-"headline": "HNSBF FDA catalyst T-1 \u00b7 2026-12-19",
-"reasons": [
-"PDUFA: Imlifidase - kidney transplant desensitization (BLA)",
-"Hansa Biopharma AB"
-],
-"links": [
-"https://www.pdufa.bio/pdufa/HNSBF-imlifidase",
-"https://www.hansabiopharma.com/files/Main/1219/4317024/2026-03-04-bla-fda-pdufa-dec-imlifidase-pr-eng-final.pdf"
-],
-"note": "",
-"sentiment": "",
-"ts": "2026-12-18T01:16:58.320223"
 }
 ],
 "filing": []
 },
 "catalysts": [
 {
-"ticker": "CAMRF",
-"company": "Camurus AB",
-"date": "2026-12-18",
-"days": 0,
-"type": "PDUFA",
-"name": "CAM2029 (octreotide) - acromegaly (NDA resubmission)",
-"cap": 4278854130.0,
-"runway": null,
-"median_move": null,
-"url": "https://www.pdufa.bio/pdufa/CAMRF-cam2029-acromegaly"
-},
-{
-"ticker": "RHHBY",
-"company": "Roche Holding AG",
-"date": "2026-12-18",
-"days": 0,
-"type": "PDUFA",
-"name": "Giredestrant (+ everolimus)",
-"cap": 386253247226.0,
-"runway": null,
-"median_move": 0.02,
-"url": "https://www.pdufa.bio/fda-decision/RHHBY-2026-11-16"
-},
-{
 "ticker": "HNSBF",
 "company": "Hansa Biopharma AB",
 "date": "2026-12-19",
-"days": 1,
+"days": 0,
 "type": "PDUFA",
 "name": "Imlifidase - kidney transplant desensitization (BLA)",
 "cap": 314161952.0,
@@ -114,7 +90,7 @@
 "ticker": "MLYS",
 "company": "Mineralys Therapeutics, Inc.",
 "date": "2026-12-22",
-"days": 4,
+"days": 3,
 "type": "PDUFA",
 "name": "Lorundrostat",
 "cap": 1142386435.0,
@@ -126,7 +102,7 @@
 "ticker": "GILD",
 "company": "Gilead Sciences, Inc.",
 "date": "2026-12-23",
-"days": 5,
+"days": 4,
 "type": "PDUFA",
 "name": "Anito-cel (anitocabtagene autoleucel)",
 "cap": 192550166437.0,
@@ -138,7 +114,7 @@
 "ticker": "PRAX",
 "company": "Praxis Precision Medicines Inc.",
 "date": "2026-12-27",
-"days": 9,
+"days": 8,
 "type": "PDUFA",
 "name": "Relutrigine (PRAX-562) - (EMBOLD)",
 "cap": 10863371073.0,
@@ -150,7 +126,7 @@
 "ticker": "VTRS",
 "company": "Viatris Inc.",
 "date": "2026-12-27",
-"days": 9,
+"days": 8,
 "type": "PDUFA",
 "name": "MR-107A-02 (fast-acting meloxicam)",
 "cap": 22115111722.0,
@@ -162,7 +138,7 @@
 "ticker": "COGT",
 "company": "Cogent Biosciences",
 "date": "2026-12-30",
-"days": 12,
+"days": 11,
 "type": "PDUFA",
 "name": "Bezuclastinib (CGT9486) - (SUMMIT)",
 "cap": 4536023580.0,

@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-19T00:49+00:00",
+"updated": "2026-12-21T13:52+00:00",
 "market_open": false,
 "counts": {
 "breakout": 0,
 "undervalued": 0,
 "exhaustion": 0,
 "badnews": 0,
-"catalyst": 3,
+"catalyst": 1,
 "filing": 0
 },
 "modules": {
@@ -16,84 +16,37 @@
 "badnews": [],
 "catalyst": [
 {
-"ticker": "HNSBF",
+"ticker": "MLYS",
 "price": null,
-"score": 90,
+"score": 85,
 "direction": "WATCH",
-"headline": "HNSBF FDA catalyst DECISION DAY \u00b7 2026-12-19",
+"headline": "MLYS FDA catalyst T-1 \u00b7 2026-12-22",
 "reasons": [
-"PDUFA: Imlifidase - kidney transplant desensitization (BLA)",
-"Hansa Biopharma AB"
+"PDUFA: Lorundrostat",
+"Mineralys Therapeutics, Inc.",
+"similar events: median move +0%",
+"cash runway ~57 months"
 ],
 "links": [
-"https://www.pdufa.bio/pdufa/HNSBF-imlifidase",
-"https://www.hansabiopharma.com/files/Main/1219/4317024/2026-03-04-bla-fda-pdufa-dec-imlifidase-pr-eng-final.pdf"
+"https://www.pdufa.bio/pdufa/MLYS-lorundrostat",
+"https://www.globenewswire.com/news-release/2026/11/04/3395833/0/en/mineralys-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html"
 ],
 "note": "",
 "sentiment": "",
-"ts": "2026-12-19T00:49:56.965040"
-},
-{
-"ticker": "CAMRF",
-"price": null,
-"score": 90,
-"direction": "WATCH",
-"headline": "CAMRF FDA catalyst DECISION DAY \u00b7 2026-12-18",
-"reasons": [
-"PDUFA: CAM2029 (octreotide) - acromegaly (NDA resubmission)",
-"Camurus AB"
-],
-"links": [
-"https://www.pdufa.bio/pdufa/CAMRF-cam2029-acromegaly",
-"https://www.camurus.com/media/press-releases/2026/camurus-nda-resubmission-for-cam2029-in-acromegaly-accepted-for-review-by-the-us-fda/"
-],
-"note": "",
-"sentiment": "",
-"ts": "2026-12-18T01:16:58.318088"
-},
-{
-"ticker": "RHHBY",
-"price": null,
-"score": 90,
-"direction": "WATCH",
-"headline": "RHHBY FDA catalyst DECISION DAY \u00b7 2026-12-18",
-"reasons": [
-"PDUFA: Giredestrant (+ everolimus)",
-"Roche Holding AG",
-"similar events: median move +0%"
-],
-"links": [
-"https://www.pdufa.bio/fda-decision/RHHBY-2026-11-16",
-"https://www.gene.com/media/press-releases/15100/2026-02-19/fda-accepts-new-drug-application-for-gen"
-],
-"note": "",
-"sentiment": "",
-"ts": "2026-12-18T01:16:58.315877"
+"ts": "2026-12-21T13:52:23.051506"
 }
 ],
 "filing": []
 },
 "catalysts": [
 {
-"ticker": "HNSBF",
-"company": "Hansa Biopharma AB",
-"date": "2026-12-19",
-"days": 0,
-"type": "PDUFA",
-"name": "Imlifidase - kidney transplant desensitization (BLA)",
-"cap": 314161952.0,
-"runway": null,
-"median_move": null,
-"url": "https://www.pdufa.bio/pdufa/HNSBF-imlifidase"
-},
-{
 "ticker": "MLYS",
 "company": "Mineralys Therapeutics, Inc.",
 "date": "2026-12-22",
-"days": 3,
+"days": 1,
 "type": "PDUFA",
 "name": "Lorundrostat",
-"cap": 1142386435.0,
+"cap": 1119361656.0,
 "runway": 56.8,
 "median_move": 0.0,
 "url": "https://www.pdufa.bio/pdufa/MLYS-lorundrostat"
@@ -102,10 +55,10 @@
 "ticker": "GILD",
 "company": "Gilead Sciences, Inc.",
 "date": "2026-12-23",
-"days": 4,
+"days": 2,
 "type": "PDUFA",
 "name": "Anito-cel (anitocabtagene autoleucel)",
-"cap": 192550166437.0,
+"cap": 194187413408.0,
 "runway": null,
 "median_move": null,
 "url": "https://www.pdufa.bio/pdufa/GILD-anito-cel"
@@ -114,7 +67,7 @@
 "ticker": "PRAX",
 "company": "Praxis Precision Medicines Inc.",
 "date": "2026-12-27",
-"days": 8,
+"days": 6,
 "type": "PDUFA",
 "name": "Relutrigine (PRAX-562) - (EMBOLD)",
 "cap": 10863371073.0,
@@ -126,10 +79,10 @@
 "ticker": "VTRS",
 "company": "Viatris Inc.",
 "date": "2026-12-27",
-"days": 8,
+"days": 6,
 "type": "PDUFA",
 "name": "MR-107A-02 (fast-acting meloxicam)",
-"cap": 22115111722.0,
+"cap": 22631016350.0,
 "runway": null,
 "median_move": null,
 "url": "https://www.pdufa.bio/pdufa/VTRS-mr-107a-02"
@@ -138,15 +91,38 @@
 "ticker": "COGT",
 "company": "Cogent Biosciences",
 "date": "2026-12-30",
-"days": 11,
+"days": 9,
 "type": "PDUFA",
 "name": "Bezuclastinib (CGT9486) - (SUMMIT)",
-"cap": 4536023580.0,
+"cap": 4588221780.0,
 "runway": 36.5,
-"median_move": -0.04,
+"median_move": -0.03,
 "url": "https://www.pdufa.bio/pdufa/COGT-bezuclastinib-summit"
+},
+{
+"ticker": "NUVB",
+"company": "Nuvation Bio Inc.",
+"date": "2027-01-04",
+"days": 14,
+"type": "PDUFA",
+"name": "IBTROZI (taletrectinib) sNDA",
+"cap": 2054070913.05,
+"runway": 50.9,
+"median_move": -0.03,
+"url": "https://www.pdufa.bio/pdufa/NUVB"
 }
 ],
 "scorecard": [],
-"scan_stats": {}
+"scan_stats": {
+"Undervalued + Insider Buying": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-21T13:52"
+},
+"Recent Insider Buying": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-21T13:52"
+}
+}
 }

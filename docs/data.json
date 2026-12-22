@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T02:47+00:00",
+"updated": "2026-12-22T13:14+00:00",
 "market_open": false,
 "counts": {
 "breakout": 0,
@@ -85,7 +85,7 @@
 "cap": 1119361656.0,
 "runway": 56.8,
 "median_move": 0.0,
-"url": "https://www.pdufa.bio/pdufa/MLYS-lorundrostat"
+"url": "https://www.pdufa.bio/fda-decision/MLYS-2026-12-18"
 },
 {
 "ticker": "GILD",
@@ -132,7 +132,7 @@
 "name": "Bezuclastinib (CGT9486) - (SUMMIT)",
 "cap": 4588221780.0,
 "runway": 36.5,
-"median_move": -0.03,
+"median_move": -0.02,
 "url": "https://www.pdufa.bio/pdufa/COGT-bezuclastinib-summit"
 },
 {
@@ -144,10 +144,21 @@
 "name": "IBTROZI (taletrectinib) sNDA",
 "cap": 2054070913.05,
 "runway": 50.9,
-"median_move": -0.03,
+"median_move": -0.02,
 "url": "https://www.pdufa.bio/pdufa/NUVB"
 }
 ],
 "scorecard": [],
-"scan_stats": {}
+"scan_stats": {
+"Undervalued + Insider Buying": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-22T13:14"
+},
+"Recent Insider Buying": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-22T13:14"
+}
+}
 }

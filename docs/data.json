@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-21T21:22+00:00",
+"updated": "2026-12-22T02:47+00:00",
 "market_open": false,
 "counts": {
 "breakout": 0,
 "undervalued": 0,
 "exhaustion": 0,
 "badnews": 0,
-"catalyst": 1,
+"catalyst": 3,
 "filing": 0
 },
 "modules": {
@@ -18,9 +18,9 @@
 {
 "ticker": "MLYS",
 "price": null,
-"score": 85,
+"score": 90,
 "direction": "WATCH",
-"headline": "MLYS FDA catalyst T-1 \u00b7 2026-12-22",
+"headline": "MLYS FDA catalyst DECISION DAY \u00b7 2026-12-22",
 "reasons": [
 "PDUFA: Lorundrostat",
 "Mineralys Therapeutics, Inc.",
@@ -33,7 +33,43 @@
 ],
 "note": "",
 "sentiment": "",
-"ts": "2026-12-21T13:52:23.051506"
+"ts": "2026-12-22T02:47:23.567990"
+},
+{
+"ticker": "GILD",
+"price": null,
+"score": 85,
+"direction": "WATCH",
+"headline": "GILD FDA catalyst T-1 \u00b7 2026-12-23",
+"reasons": [
+"PDUFA: Anito-cel (anitocabtagene autoleucel)",
+"Gilead Sciences, Inc."
+],
+"links": [
+"https://www.pdufa.bio/pdufa/GILD-anito-cel",
+"https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/"
+],
+"note": "",
+"sentiment": "",
+"ts": "2026-12-22T02:47:23.569235"
+},
+{
+"ticker": "DYN",
+"price": null,
+"score": 60,
+"direction": "WATCH",
+"headline": "DYN FDA catalyst T-30 \u00b7 2027-01-21",
+"reasons": [
+"PDUFA: Z-rostudirsen - Duchenne muscular dystrophy, exon 51",
+"Dyne Therapeutics, Inc."
+],
+"links": [
+"https://www.pdufa.bio/pdufa/DYN-z-rostudirsen",
+"https://www.sec.gov/Archives/edgar/data/1818794/000119312526323940/dyn-ex99_1.htm"
+],
+"note": "",
+"sentiment": "",
+"ts": "2026-12-22T02:47:23.570309"
 }
 ],
 "filing": []
@@ -43,7 +79,7 @@
 "ticker": "MLYS",
 "company": "Mineralys Therapeutics, Inc.",
 "date": "2026-12-22",
-"days": 1,
+"days": 0,
 "type": "PDUFA",
 "name": "Lorundrostat",
 "cap": 1119361656.0,
@@ -55,7 +91,7 @@
 "ticker": "GILD",
 "company": "Gilead Sciences, Inc.",
 "date": "2026-12-23",
-"days": 2,
+"days": 1,
 "type": "PDUFA",
 "name": "Anito-cel (anitocabtagene autoleucel)",
 "cap": 194187413408.0,
@@ -67,7 +103,7 @@
 "ticker": "PRAX",
 "company": "Praxis Precision Medicines Inc.",
 "date": "2026-12-27",
-"days": 6,
+"days": 5,
 "type": "PDUFA",
 "name": "Relutrigine (PRAX-562) - (EMBOLD)",
 "cap": 10863371073.0,
@@ -79,7 +115,7 @@
 "ticker": "VTRS",
 "company": "Viatris Inc.",
 "date": "2026-12-27",
-"days": 6,
+"days": 5,
 "type": "PDUFA",
 "name": "MR-107A-02 (fast-acting meloxicam)",
 "cap": 22631016350.0,
@@ -91,7 +127,7 @@
 "ticker": "COGT",
 "company": "Cogent Biosciences",
 "date": "2026-12-30",
-"days": 9,
+"days": 8,
 "type": "PDUFA",
 "name": "Bezuclastinib (CGT9486) - (SUMMIT)",
 "cap": 4588221780.0,
@@ -103,7 +139,7 @@
 "ticker": "NUVB",
 "company": "Nuvation Bio Inc.",
 "date": "2027-01-04",
-"days": 14,
+"days": 13,
 "type": "PDUFA",
 "name": "IBTROZI (taletrectinib) sNDA",
 "cap": 2054070913.05,

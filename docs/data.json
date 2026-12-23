@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-22T19:46+00:00",
-"market_open": true,
+"updated": "2026-12-23T00:04+00:00",
+"market_open": false,
 "counts": {
 "breakout": 0,
 "undervalued": 0,
 "exhaustion": 0,
 "badnews": 0,
-"catalyst": 3,
+"catalyst": 5,
 "filing": 0
 },
 "modules": {
@@ -15,6 +15,24 @@
 "exhaustion": [],
 "badnews": [],
 "catalyst": [
+{
+"ticker": "GILD",
+"price": null,
+"score": 90,
+"direction": "WATCH",
+"headline": "GILD FDA catalyst DECISION DAY \u00b7 2026-12-23",
+"reasons": [
+"PDUFA: Anito-cel (anitocabtagene autoleucel)",
+"Gilead Sciences, Inc."
+],
+"links": [
+"https://www.pdufa.bio/pdufa/GILD-anito-cel",
+"https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/"
+],
+"note": "",
+"sentiment": "",
+"ts": "2026-12-23T00:04:15.418514"
+},
 {
 "ticker": "MLYS",
 "price": null,
@@ -36,22 +54,42 @@
 "ts": "2026-12-22T02:47:23.567990"
 },
 {
-"ticker": "GILD",
+"ticker": "COGT",
 "price": null,
-"score": 85,
+"score": 75,
 "direction": "WATCH",
-"headline": "GILD FDA catalyst T-1 \u00b7 2026-12-23",
+"headline": "COGT FDA catalyst T-7 \u00b7 2026-12-30",
 "reasons": [
-"PDUFA: Anito-cel (anitocabtagene autoleucel)",
-"Gilead Sciences, Inc."
+"PDUFA: Bezuclastinib (CGT9486) - (SUMMIT)",
+"Cogent Biosciences",
+"similar events: median move -0%",
+"cash runway ~36 months"
 ],
 "links": [
-"https://www.pdufa.bio/pdufa/GILD-anito-cel",
-"https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/"
+"https://www.pdufa.bio/pdufa/COGT-bezuclastinib-summit",
+"https://www.sec.gov/Archives/edgar/data/1622229/000119312526341315/cogt-ex99_1.htm"
 ],
 "note": "",
 "sentiment": "",
-"ts": "2026-12-22T02:47:23.569235"
+"ts": "2026-12-23T00:04:15.419604"
+},
+{
+"ticker": "VSTM",
+"price": null,
+"score": 60,
+"direction": "WATCH",
+"headline": "VSTM FDA catalyst T-30 \u00b7 2027-01-22",
+"reasons": [
+"Readout: avutometinib + defactinib + gemcitabine/nab-paclitaxel, RAMP 205 Data, 2027 ASCO GI\u2026",
+"Verastem, Inc."
+],
+"links": [
+"https://investor.verastem.com/news-releases/news-release-details/verastem-oncology-present-updated-data-2027-asco-gi-symposium",
+"https://investor.verastem.com/news-releases/news-release-details/verastem-oncology-present-updated-data-2027-asco-gi-symposium"
+],
+"note": "",
+"sentiment": "",
+"ts": "2026-12-23T00:04:15.422068"
 },
 {
 "ticker": "DYN",
@@ -76,22 +114,10 @@
 },
 "catalysts": [
 {
-"ticker": "MLYS",
-"company": "Mineralys Therapeutics, Inc.",
-"date": "2026-12-22",
-"days": 0,
-"type": "PDUFA",
-"name": "Lorundrostat",
-"cap": 1119361656.0,
-"runway": 56.8,
-"median_move": 0.0,
-"url": "https://www.pdufa.bio/fda-decision/MLYS-2026-12-18"
-},
-{
 "ticker": "GILD",
 "company": "Gilead Sciences, Inc.",
 "date": "2026-12-23",
-"days": 1,
+"days": 0,
 "type": "PDUFA",
 "name": "Anito-cel (anitocabtagene autoleucel)",
 "cap": 194187413408.0,
@@ -103,7 +129,7 @@
 "ticker": "PRAX",
 "company": "Praxis Precision Medicines Inc.",
 "date": "2026-12-27",
-"days": 5,
+"days": 4,
 "type": "PDUFA",
 "name": "Relutrigine (PRAX-562) - (EMBOLD)",
 "cap": 10863371073.0,
@@ -115,7 +141,7 @@
 "ticker": "VTRS",
 "company": "Viatris Inc.",
 "date": "2026-12-27",
-"days": 5,
+"days": 4,
 "type": "PDUFA",
 "name": "MR-107A-02 (fast-acting meloxicam)",
 "cap": 22631016350.0,
@@ -127,7 +153,7 @@
 "ticker": "COGT",
 "company": "Cogent Biosciences",
 "date": "2026-12-30",
-"days": 8,
+"days": 7,
 "type": "PDUFA",
 "name": "Bezuclastinib (CGT9486) - (SUMMIT)",
 "cap": 4588221780.0,
@@ -139,51 +165,27 @@
 "ticker": "NUVB",
 "company": "Nuvation Bio Inc.",
 "date": "2027-01-04",
-"days": 13,
+"days": 12,
 "type": "PDUFA",
 "name": "IBTROZI (taletrectinib) sNDA",
 "cap": 2054070913.05,
 "runway": 50.9,
 "median_move": -0.02,
 "url": "https://www.pdufa.bio/pdufa/NUVB"
+},
+{
+"ticker": "IBRX",
+"company": "ImmunityBio, Inc.",
+"date": "2027-01-06",
+"days": 14,
+"type": "PDUFA",
+"name": "ANKTIVA (N-803) + BCG - papillary-only BCG-unresponsive NMIBC",
+"cap": 10386395475.400002,
+"runway": 15.5,
+"median_move": 0.02,
+"url": "https://www.pdufa.bio/fda-decision/IBRX-2026-10-14"
 }
 ],
 "scorecard": [],
-"scan_stats": {
-"ATH Breakout Watch": {
-"rows": 0,
-"alerts": 0,
-"at": "2026-12-22T19:45"
-},
-"New 52W High (confirmed)": {
-"rows": 0,
-"alerts": 0,
-"at": "2026-12-22T19:45"
-},
-"Exhaustion / Short Setup": {
-"rows": 0,
-"alerts": 0,
-"at": "2026-12-22T19:46"
-},
-"Overbought Signal": {
-"rows": 0,
-"alerts": 0,
-"at": "2026-12-22T19:46"
-},
-"Earnings Gap Down": {
-"rows": 0,
-"alerts": 0,
-"at": "2026-12-22T19:46"
-},
-"Analyst Downgrades": {
-"rows": 0,
-"alerts": 0,
-"at": "2026-12-22T19:46"
-},
-"Top Losers (news check)": {
-"rows": 0,
-"alerts": 0,
-"at": "2026-12-22T19:46"
-}
-}
+"scan_stats": {}
 }

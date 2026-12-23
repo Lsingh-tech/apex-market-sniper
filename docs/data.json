@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T00:04+00:00",
+"updated": "2026-12-23T12:55+00:00",
 "market_open": false,
 "counts": {
 "breakout": 0,
@@ -123,7 +123,7 @@
 "cap": 194187413408.0,
 "runway": null,
 "median_move": null,
-"url": "https://www.pdufa.bio/pdufa/GILD-anito-cel"
+"url": "https://www.pdufa.bio/fda-decision/GILD-2026-12-21"
 },
 {
 "ticker": "PRAX",
@@ -147,7 +147,7 @@
 "cap": 22631016350.0,
 "runway": null,
 "median_move": null,
-"url": "https://www.pdufa.bio/pdufa/VTRS-mr-107a-02"
+"url": "https://www.pdufa.bio/fda-decision/VTRS-2026-12-22"
 },
 {
 "ticker": "COGT",
@@ -187,5 +187,16 @@
 }
 ],
 "scorecard": [],
-"scan_stats": {}
+"scan_stats": {
+"Undervalued + Insider Buying": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-23T12:54"
+},
+"Recent Insider Buying": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-23T12:55"
+}
+}
 }

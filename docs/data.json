@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-23T23:47+00:00",
+"updated": "2026-12-24T12:59+00:00",
 "market_open": false,
 "counts": {
 "breakout": 0,
 "undervalued": 0,
 "exhaustion": 0,
 "badnews": 0,
-"catalyst": 3,
+"catalyst": 1,
 "filing": 0
 },
 "modules": {
@@ -16,82 +16,32 @@
 "badnews": [],
 "catalyst": [
 {
-"ticker": "GILD",
-"price": null,
-"score": 90,
-"direction": "WATCH",
-"headline": "GILD FDA catalyst DECISION DAY \u00b7 2026-12-23",
-"reasons": [
-"PDUFA: Anito-cel (anitocabtagene autoleucel)",
-"Gilead Sciences, Inc."
-],
-"links": [
-"https://www.pdufa.bio/pdufa/GILD-anito-cel",
-"https://www.businesswire.com/news/home/20261104303376/en/Gilead-and-Kite-Advance-Leadership-With-New-Data-Across-Pipeline-and-Portfolio-at-ASH-2026/"
-],
-"note": "",
-"sentiment": "",
-"ts": "2026-12-23T00:04:15.418514"
-},
-{
-"ticker": "COGT",
-"price": null,
-"score": 75,
-"direction": "WATCH",
-"headline": "COGT FDA catalyst T-7 \u00b7 2026-12-30",
-"reasons": [
-"PDUFA: Bezuclastinib (CGT9486) - (SUMMIT)",
-"Cogent Biosciences",
-"similar events: median move -0%",
-"cash runway ~36 months"
-],
-"links": [
-"https://www.pdufa.bio/pdufa/COGT-bezuclastinib-summit",
-"https://www.sec.gov/Archives/edgar/data/1622229/000119312526341315/cogt-ex99_1.htm"
-],
-"note": "",
-"sentiment": "",
-"ts": "2026-12-23T00:04:15.419604"
-},
-{
-"ticker": "VSTM",
+"ticker": "CTMX",
 "price": null,
 "score": 60,
 "direction": "WATCH",
-"headline": "VSTM FDA catalyst T-30 \u00b7 2027-01-22",
+"headline": "CTMX FDA catalyst T-30 \u00b7 2027-01-23",
 "reasons": [
-"Readout: avutometinib + defactinib + gemcitabine/nab-paclitaxel, RAMP 205 Data, 2027 ASCO GI\u2026",
-"Verastem, Inc."
+"Readout: Varseta-M (CX-2051) Phase 1 Interim data, 2027 ASCO GI rapid oral abstract session",
+"CytomX Therapeutics, Inc."
 ],
 "links": [
-"https://investor.verastem.com/news-releases/news-release-details/verastem-oncology-present-updated-data-2027-asco-gi-symposium",
-"https://investor.verastem.com/news-releases/news-release-details/verastem-oncology-present-updated-data-2027-asco-gi-symposium"
+"https://www.globenewswire.com/news-release/2026/12/15/3421937/37704/en/cytomx-therapeutics-to-present-interim-phase-1-data-for-varsetatug-masetecan-varseta-m-in-metastatic-colorectal-cancer-at-the-2027-asco-gastrointestinal-cancers-symposium.html",
+"https://www.globenewswire.com/news-release/2026/12/15/3421937/37704/en/cytomx-therapeutics-to-present-interim-phase-1-data-for-varsetatug-masetecan-varseta-m-in-metastatic-colorectal-cancer-at-the-2027-asco-gastrointestinal-cancers-symposium.html"
 ],
 "note": "",
 "sentiment": "",
-"ts": "2026-12-23T00:04:15.422068"
+"ts": "2026-12-24T12:58:43.900734"
 }
 ],
 "filing": []
 },
 "catalysts": [
 {
-"ticker": "GILD",
-"company": "Gilead Sciences, Inc.",
-"date": "2026-12-23",
-"days": 0,
-"type": "PDUFA",
-"name": "Anito-cel (anitocabtagene autoleucel)",
-"cap": 194187413408.0,
-"runway": null,
-"median_move": null,
-"url": "https://www.pdufa.bio/fda-decision/GILD-2026-12-21"
-},
-{
 "ticker": "PRAX",
 "company": "Praxis Precision Medicines Inc.",
 "date": "2026-12-27",
-"days": 4,
+"days": 3,
 "type": "PDUFA",
 "name": "Relutrigine (PRAX-562) - (EMBOLD)",
 "cap": 10863371073.0,
@@ -103,7 +53,7 @@
 "ticker": "VTRS",
 "company": "Viatris Inc.",
 "date": "2026-12-27",
-"days": 4,
+"days": 3,
 "type": "PDUFA",
 "name": "MR-107A-02 (fast-acting meloxicam)",
 "cap": 22631016350.0,
@@ -115,10 +65,10 @@
 "ticker": "COGT",
 "company": "Cogent Biosciences",
 "date": "2026-12-30",
-"days": 7,
+"days": 6,
 "type": "PDUFA",
 "name": "Bezuclastinib (CGT9486) - (SUMMIT)",
-"cap": 4588221780.0,
+"cap": 4640419980.0,
 "runway": 36.5,
 "median_move": -0.02,
 "url": "https://www.pdufa.bio/pdufa/COGT-bezuclastinib-summit"
@@ -127,7 +77,7 @@
 "ticker": "NUVB",
 "company": "Nuvation Bio Inc.",
 "date": "2027-01-04",
-"days": 12,
+"days": 11,
 "type": "PDUFA",
 "name": "IBTROZI (taletrectinib) sNDA",
 "cap": 2054070913.05,
@@ -139,7 +89,7 @@
 "ticker": "IBRX",
 "company": "ImmunityBio, Inc.",
 "date": "2027-01-06",
-"days": 14,
+"days": 13,
 "type": "PDUFA",
 "name": "ANKTIVA (N-803) + BCG - papillary-only BCG-unresponsive NMIBC",
 "cap": 10386395475.400002,
@@ -149,5 +99,16 @@
 }
 ],
 "scorecard": [],
-"scan_stats": {}
+"scan_stats": {
+"Undervalued + Insider Buying": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-24T12:58"
+},
+"Recent Insider Buying": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-24T12:59"
+}
+}
 }

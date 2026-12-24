@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-24T19:21+00:00",
-"market_open": true,
+"updated": "2026-12-24T23:39+00:00",
+"market_open": false,
 "counts": {
 "breakout": 0,
 "undervalued": 0,
@@ -99,41 +99,5 @@
 }
 ],
 "scorecard": [],
-"scan_stats": {
-"ATH Breakout Watch": {
-"rows": 0,
-"alerts": 0,
-"at": "2026-12-24T19:19"
-},
-"New 52W High (confirmed)": {
-"rows": 0,
-"alerts": 0,
-"at": "2026-12-24T19:20"
-},
-"Exhaustion / Short Setup": {
-"rows": 0,
-"alerts": 0,
-"at": "2026-12-24T19:20"
-},
-"Overbought Signal": {
-"rows": 0,
-"alerts": 0,
-"at": "2026-12-24T19:20"
-},
-"Earnings Gap Down": {
-"rows": 0,
-"alerts": 0,
-"at": "2026-12-24T19:20"
-},
-"Analyst Downgrades": {
-"rows": 0,
-"alerts": 0,
-"at": "2026-12-24T19:21"
-},
-"Top Losers (news check)": {
-"rows": 0,
-"alerts": 0,
-"at": "2026-12-24T19:21"
-}
-}
+"scan_stats": {}
 }

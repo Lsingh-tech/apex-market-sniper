@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-24T12:59+00:00",
-"market_open": false,
+"updated": "2026-12-24T19:21+00:00",
+"market_open": true,
 "counts": {
 "breakout": 0,
 "undervalued": 0,
@@ -46,7 +46,7 @@
 "name": "Relutrigine (PRAX-562) - (EMBOLD)",
 "cap": 10863371073.0,
 "runway": 33.4,
-"median_move": 0.02,
+"median_move": null,
 "url": "https://www.pdufa.bio/fda-decision/PRAX-2026-12-15"
 },
 {
@@ -70,7 +70,7 @@
 "name": "Bezuclastinib (CGT9486) - (SUMMIT)",
 "cap": 4640419980.0,
 "runway": 36.5,
-"median_move": -0.02,
+"median_move": null,
 "url": "https://www.pdufa.bio/pdufa/COGT-bezuclastinib-summit"
 },
 {
@@ -82,7 +82,7 @@
 "name": "IBTROZI (taletrectinib) sNDA",
 "cap": 2054070913.05,
 "runway": 50.9,
-"median_move": -0.02,
+"median_move": null,
 "url": "https://www.pdufa.bio/pdufa/NUVB"
 },
 {
@@ -94,21 +94,46 @@
 "name": "ANKTIVA (N-803) + BCG - papillary-only BCG-unresponsive NMIBC",
 "cap": 10386395475.400002,
 "runway": 15.5,
-"median_move": 0.02,
+"median_move": null,
 "url": "https://www.pdufa.bio/fda-decision/IBRX-2026-10-14"
 }
 ],
 "scorecard": [],
 "scan_stats": {
-"Undervalued + Insider Buying": {
+"ATH Breakout Watch": {
 "rows": 0,
 "alerts": 0,
-"at": "2026-12-24T12:58"
+"at": "2026-12-24T19:19"
 },
-"Recent Insider Buying": {
+"New 52W High (confirmed)": {
 "rows": 0,
 "alerts": 0,
-"at": "2026-12-24T12:59"
+"at": "2026-12-24T19:20"
+},
+"Exhaustion / Short Setup": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-24T19:20"
+},
+"Overbought Signal": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-24T19:20"
+},
+"Earnings Gap Down": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-24T19:20"
+},
+"Analyst Downgrades": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-24T19:21"
+},
+"Top Losers (news check)": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-24T19:21"
 }
 }
 }

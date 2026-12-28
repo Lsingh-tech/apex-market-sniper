@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-25T23:25+00:00",
-"market_open": false,
+"updated": "2026-12-28T15:12+00:00",
+"market_open": true,
 "counts": {
 "breakout": 0,
 "undervalued": 0,
@@ -16,56 +16,33 @@
 "badnews": [],
 "catalyst": [
 {
-"ticker": "CTMX",
+"ticker": "NUVB",
 "price": null,
-"score": 60,
+"score": 75,
 "direction": "WATCH",
-"headline": "CTMX FDA catalyst T-30 \u00b7 2027-01-23",
+"headline": "NUVB FDA catalyst T-7 \u00b7 2027-01-04",
 "reasons": [
-"Readout: Varseta-M (CX-2051) Phase 1 Interim data, 2027 ASCO GI rapid oral abstract session",
-"CytomX Therapeutics, Inc."
+"PDUFA: IBTROZI (taletrectinib) sNDA",
+"Nuvation Bio Inc.",
+"cash runway ~51 months"
 ],
 "links": [
-"https://www.globenewswire.com/news-release/2026/12/15/3421937/37704/en/cytomx-therapeutics-to-present-interim-phase-1-data-for-varsetatug-masetecan-varseta-m-in-metastatic-colorectal-cancer-at-the-2027-asco-gastrointestinal-cancers-symposium.html",
-"https://www.globenewswire.com/news-release/2026/12/15/3421937/37704/en/cytomx-therapeutics-to-present-interim-phase-1-data-for-varsetatug-masetecan-varseta-m-in-metastatic-colorectal-cancer-at-the-2027-asco-gastrointestinal-cancers-symposium.html"
+"https://www.pdufa.bio/pdufa/NUVB",
+"https://www.sec.gov/Archives/edgar/data/1811063/000119312526336751/d261840dex991.htm"
 ],
 "note": "",
 "sentiment": "",
-"ts": "2026-12-24T12:58:43.900734"
+"ts": "2026-12-28T15:10:44.802598"
 }
 ],
 "filing": []
 },
 "catalysts": [
 {
-"ticker": "PRAX",
-"company": "Praxis Precision Medicines Inc.",
-"date": "2026-12-27",
-"days": 2,
-"type": "PDUFA",
-"name": "Relutrigine (PRAX-562) - (EMBOLD)",
-"cap": 10863371073.0,
-"runway": 33.4,
-"median_move": null,
-"url": "https://www.pdufa.bio/fda-decision/PRAX-2026-12-15"
-},
-{
-"ticker": "VTRS",
-"company": "Viatris Inc.",
-"date": "2026-12-27",
-"days": 2,
-"type": "PDUFA",
-"name": "MR-107A-02 (fast-acting meloxicam)",
-"cap": 22631016350.0,
-"runway": null,
-"median_move": null,
-"url": "https://www.pdufa.bio/fda-decision/VTRS-2026-12-22"
-},
-{
 "ticker": "COGT",
 "company": "Cogent Biosciences",
 "date": "2026-12-30",
-"days": 5,
+"days": 2,
 "type": "PDUFA",
 "name": "Bezuclastinib (CGT9486) - (SUMMIT)",
 "cap": 4652599560.0,
@@ -77,7 +54,7 @@
 "ticker": "NUVB",
 "company": "Nuvation Bio Inc.",
 "date": "2027-01-04",
-"days": 10,
+"days": 7,
 "type": "PDUFA",
 "name": "IBTROZI (taletrectinib) sNDA",
 "cap": 2054070913.05,
@@ -89,15 +66,73 @@
 "ticker": "IBRX",
 "company": "ImmunityBio, Inc.",
 "date": "2027-01-06",
-"days": 12,
+"days": 9,
 "type": "PDUFA",
 "name": "ANKTIVA (N-803) + BCG - papillary-only BCG-unresponsive NMIBC",
 "cap": 10386395475.400002,
 "runway": 15.5,
 "median_move": null,
 "url": "https://www.pdufa.bio/fda-decision/IBRX-2026-10-14"
+},
+{
+"ticker": "RHHBY",
+"company": "Roche Holding AG",
+"date": "2027-01-10",
+"days": 13,
+"type": "PDUFA",
+"name": "Enspryng (satralizumab) - MOGAD (METEOROID)",
+"cap": 330959928275.0,
+"runway": null,
+"median_move": null,
+"url": "https://www.pdufa.bio/pdufa/RHHBY-enspryng-mogad"
 }
 ],
 "scorecard": [],
-"scan_stats": {}
+"scan_stats": {
+"Undervalued + Insider Buying": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-28T15:10"
+},
+"Recent Insider Buying": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-28T15:11"
+},
+"ATH Breakout Watch": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-28T15:11"
+},
+"New 52W High (confirmed)": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-28T15:11"
+},
+"Exhaustion / Short Setup": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-28T15:11"
+},
+"Overbought Signal": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-28T15:11"
+},
+"Earnings Gap Down": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-28T15:12"
+},
+"Analyst Downgrades": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-28T15:12"
+},
+"Top Losers (news check)": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-28T15:12"
+}
+}
 }

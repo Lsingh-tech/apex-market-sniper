@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-28T23:07+00:00",
+"updated": "2026-12-29T14:16+00:00",
 "market_open": false,
 "counts": {
 "breakout": 0,
 "undervalued": 0,
 "exhaustion": 0,
 "badnews": 0,
-"catalyst": 1,
+"catalyst": 3,
 "filing": 0
 },
 "modules": {
@@ -15,6 +15,25 @@
 "exhaustion": [],
 "badnews": [],
 "catalyst": [
+{
+"ticker": "COGT",
+"price": null,
+"score": 85,
+"direction": "WATCH",
+"headline": "COGT FDA catalyst T-1 \u00b7 2026-12-30",
+"reasons": [
+"PDUFA: Bezuclastinib (CGT9486) - (SUMMIT)",
+"Cogent Biosciences",
+"cash runway ~36 months"
+],
+"links": [
+"https://www.pdufa.bio/pdufa/COGT-bezuclastinib-summit",
+"https://www.sec.gov/Archives/edgar/data/1622229/000119312526341315/cogt-ex99_1.htm"
+],
+"note": "",
+"sentiment": "",
+"ts": "2026-12-29T14:16:32.737559"
+},
 {
 "ticker": "NUVB",
 "price": null,
@@ -33,6 +52,24 @@
 "note": "",
 "sentiment": "",
 "ts": "2026-12-28T15:10:44.802598"
+},
+{
+"ticker": "INSM",
+"price": null,
+"score": 60,
+"direction": "WATCH",
+"headline": "INSM FDA catalyst T-30 \u00b7 2027-01-28",
+"reasons": [
+"PDUFA: ARIKAYCE (amikacin liposome inhalation suspension) - MAC lung disease (sNDA)",
+"INSMED Inc"
+],
+"links": [
+"https://www.pdufa.bio/pdufa/INSM-arikayce",
+"https://www.prnewswire.com/news-releases/insmed-reports-third-quarter-2026-financial-results-and-provides-business-update-302922707.html"
+],
+"note": "",
+"sentiment": "",
+"ts": "2026-12-29T14:16:32.739719"
 }
 ],
 "filing": []
@@ -42,7 +79,7 @@
 "ticker": "COGT",
 "company": "Cogent Biosciences",
 "date": "2026-12-30",
-"days": 2,
+"days": 1,
 "type": "PDUFA",
 "name": "Bezuclastinib (CGT9486) - (SUMMIT)",
 "cap": 4652599560.0,
@@ -54,7 +91,7 @@
 "ticker": "NUVB",
 "company": "Nuvation Bio Inc.",
 "date": "2027-01-04",
-"days": 7,
+"days": 6,
 "type": "PDUFA",
 "name": "IBTROZI (taletrectinib) sNDA",
 "cap": 2054070913.05,
@@ -66,7 +103,7 @@
 "ticker": "IBRX",
 "company": "ImmunityBio, Inc.",
 "date": "2027-01-06",
-"days": 9,
+"days": 8,
 "type": "PDUFA",
 "name": "ANKTIVA (N-803) + BCG - papillary-only BCG-unresponsive NMIBC",
 "cap": 10386395475.400002,
@@ -78,7 +115,7 @@
 "ticker": "RHHBY",
 "company": "Roche Holding AG",
 "date": "2027-01-10",
-"days": 13,
+"days": 12,
 "type": "PDUFA",
 "name": "Enspryng (satralizumab) - MOGAD (METEOROID)",
 "cap": 330959928275.0,
@@ -88,5 +125,16 @@
 }
 ],
 "scorecard": [],
-"scan_stats": {}
+"scan_stats": {
+"Undervalued + Insider Buying": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-29T14:16"
+},
+"Recent Insider Buying": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-29T14:16"
+}
+}
 }

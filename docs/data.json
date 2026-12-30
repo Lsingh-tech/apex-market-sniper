@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-30T13:27+00:00",
-"market_open": false,
+"updated": "2026-12-30T20:00+00:00",
+"market_open": true,
 "counts": {
 "breakout": 0,
 "undervalued": 0,
@@ -95,18 +95,6 @@
 },
 "catalysts": [
 {
-"ticker": "COGT",
-"company": "Cogent Biosciences",
-"date": "2026-12-30",
-"days": 0,
-"type": "PDUFA",
-"name": "Bezuclastinib (CGT9486) - (SUMMIT)",
-"cap": 4492525080.0,
-"runway": 36.5,
-"median_move": null,
-"url": "https://www.pdufa.bio/pdufa/COGT-bezuclastinib-summit"
-},
-{
 "ticker": "NUVB",
 "company": "Nuvation Bio Inc.",
 "date": "2027-01-04",
@@ -145,15 +133,40 @@
 ],
 "scorecard": [],
 "scan_stats": {
-"Undervalued + Insider Buying": {
+"ATH Breakout Watch": {
 "rows": 0,
 "alerts": 0,
-"at": "2026-12-30T13:27"
+"at": "2026-12-30T19:59"
 },
-"Recent Insider Buying": {
+"New 52W High (confirmed)": {
 "rows": 0,
 "alerts": 0,
-"at": "2026-12-30T13:27"
+"at": "2026-12-30T19:59"
+},
+"Exhaustion / Short Setup": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-30T19:59"
+},
+"Overbought Signal": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-30T20:00"
+},
+"Earnings Gap Down": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-30T20:00"
+},
+"Analyst Downgrades": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-30T20:00"
+},
+"Top Losers (news check)": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-30T20:00"
 }
 }
 }

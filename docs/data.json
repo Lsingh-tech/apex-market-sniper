@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-29T20:35+00:00",
-"market_open": true,
+"updated": "2026-12-30T01:36+00:00",
+"market_open": false,
 "counts": {
 "breakout": 0,
 "undervalued": 0,
 "exhaustion": 0,
 "badnews": 0,
-"catalyst": 3,
+"catalyst": 5,
 "filing": 0
 },
 "modules": {
@@ -18,9 +18,9 @@
 {
 "ticker": "COGT",
 "price": null,
-"score": 85,
+"score": 90,
 "direction": "WATCH",
-"headline": "COGT FDA catalyst T-1 \u00b7 2026-12-30",
+"headline": "COGT FDA catalyst DECISION DAY \u00b7 2026-12-30",
 "reasons": [
 "PDUFA: Bezuclastinib (CGT9486) - (SUMMIT)",
 "Cogent Biosciences",
@@ -32,7 +32,26 @@
 ],
 "note": "",
 "sentiment": "",
-"ts": "2026-12-29T14:16:32.737559"
+"ts": "2026-12-30T01:36:25.584089"
+},
+{
+"ticker": "IBRX",
+"price": null,
+"score": 75,
+"direction": "WATCH",
+"headline": "IBRX FDA catalyst T-7 \u00b7 2027-01-06",
+"reasons": [
+"PDUFA: ANKTIVA (N-803) + BCG - papillary-only BCG-unresponsive NMIBC",
+"ImmunityBio, Inc.",
+"cash runway ~16 months"
+],
+"links": [
+"https://www.pdufa.bio/fda-decision/IBRX-2026-10-14",
+"https://www.sec.gov/Archives/edgar/data/1326110/000132611026000077/ibrx-202684x8kexhibit991.htm"
+],
+"note": "",
+"sentiment": "",
+"ts": "2026-12-30T01:36:25.586442"
 },
 {
 "ticker": "NUVB",
@@ -52,6 +71,25 @@
 "note": "",
 "sentiment": "",
 "ts": "2026-12-28T15:10:44.802598"
+},
+{
+"ticker": "PRAX",
+"price": null,
+"score": 60,
+"direction": "WATCH",
+"headline": "PRAX FDA catalyst T-30 \u00b7 2027-01-29",
+"reasons": [
+"PDUFA: ulixacaltamide",
+"Praxis Precision Medicines Inc.",
+"cash runway ~33 months"
+],
+"links": [
+"https://www.pdufa.bio/pdufa/PRAX-ulixacaltamide",
+"https://www.sec.gov/Archives/edgar/data/1689548/000168954826000101/prax-20261221.htm"
+],
+"note": "",
+"sentiment": "",
+"ts": "2026-12-30T01:36:25.588698"
 },
 {
 "ticker": "INSM",
@@ -79,7 +117,7 @@
 "ticker": "COGT",
 "company": "Cogent Biosciences",
 "date": "2026-12-30",
-"days": 1,
+"days": 0,
 "type": "PDUFA",
 "name": "Bezuclastinib (CGT9486) - (SUMMIT)",
 "cap": 4652599560.0,
@@ -91,7 +129,7 @@
 "ticker": "NUVB",
 "company": "Nuvation Bio Inc.",
 "date": "2027-01-04",
-"days": 6,
+"days": 5,
 "type": "PDUFA",
 "name": "IBTROZI (taletrectinib) sNDA",
 "cap": 2054070913.05,
@@ -103,7 +141,7 @@
 "ticker": "IBRX",
 "company": "ImmunityBio, Inc.",
 "date": "2027-01-06",
-"days": 8,
+"days": 7,
 "type": "PDUFA",
 "name": "ANKTIVA (N-803) + BCG - papillary-only BCG-unresponsive NMIBC",
 "cap": 10386395475.400002,
@@ -115,7 +153,7 @@
 "ticker": "RHHBY",
 "company": "Roche Holding AG",
 "date": "2027-01-10",
-"days": 12,
+"days": 11,
 "type": "PDUFA",
 "name": "Enspryng (satralizumab) - MOGAD (METEOROID)",
 "cap": 330959928275.0,
@@ -125,41 +163,5 @@
 }
 ],
 "scorecard": [],
-"scan_stats": {
-"ATH Breakout Watch": {
-"rows": 0,
-"alerts": 0,
-"at": "2026-12-29T20:33"
-},
-"New 52W High (confirmed)": {
-"rows": 0,
-"alerts": 0,
-"at": "2026-12-29T20:33"
-},
-"Exhaustion / Short Setup": {
-"rows": 0,
-"alerts": 0,
-"at": "2026-12-29T20:34"
-},
-"Overbought Signal": {
-"rows": 0,
-"alerts": 0,
-"at": "2026-12-29T20:34"
-},
-"Earnings Gap Down": {
-"rows": 0,
-"alerts": 0,
-"at": "2026-12-29T20:34"
-},
-"Analyst Downgrades": {
-"rows": 0,
-"alerts": 0,
-"at": "2026-12-29T20:34"
-},
-"Top Losers (news check)": {
-"rows": 0,
-"alerts": 0,
-"at": "2026-12-29T20:35"
-}
-}
+"scan_stats": {}
 }

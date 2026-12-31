@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-30T20:00+00:00",
-"market_open": true,
+"updated": "2026-12-31T00:54+00:00",
+"market_open": false,
 "counts": {
 "breakout": 0,
 "undervalued": 0,
 "exhaustion": 0,
 "badnews": 0,
-"catalyst": 4,
+"catalyst": 5,
 "filing": 0
 },
 "modules": {
@@ -54,6 +54,24 @@
 "ts": "2026-12-30T01:36:25.586442"
 },
 {
+"ticker": "PHAR",
+"price": null,
+"score": 60,
+"direction": "WATCH",
+"headline": "PHAR FDA catalyst T-30 \u00b7 2027-01-30",
+"reasons": [
+"PDUFA: Joenja (leniolisib) lower doses - APDS, ages 4+ from 13 kg (sNDA)",
+"Pharming Group N.V."
+],
+"links": [
+"https://www.pdufa.bio/pdufa/PHAR-joenja",
+"https://www.sec.gov/Archives/edgar/data/1828316/000182831626000041/pharmingannouncesusfdaacce.htm"
+],
+"note": "",
+"sentiment": "",
+"ts": "2026-12-31T00:54:35.387416"
+},
+{
 "ticker": "PRAX",
 "price": null,
 "score": 60,
@@ -98,7 +116,7 @@
 "ticker": "NUVB",
 "company": "Nuvation Bio Inc.",
 "date": "2027-01-04",
-"days": 5,
+"days": 4,
 "type": "PDUFA",
 "name": "IBTROZI (taletrectinib) sNDA",
 "cap": 2054070913.05,
@@ -110,7 +128,7 @@
 "ticker": "IBRX",
 "company": "ImmunityBio, Inc.",
 "date": "2027-01-06",
-"days": 7,
+"days": 6,
 "type": "PDUFA",
 "name": "ANKTIVA (N-803) + BCG - papillary-only BCG-unresponsive NMIBC",
 "cap": 10386395475.400002,
@@ -122,7 +140,7 @@
 "ticker": "RHHBY",
 "company": "Roche Holding AG",
 "date": "2027-01-10",
-"days": 11,
+"days": 10,
 "type": "PDUFA",
 "name": "Enspryng (satralizumab) - MOGAD (METEOROID)",
 "cap": 326101800887.0,
@@ -132,41 +150,5 @@
 }
 ],
 "scorecard": [],
-"scan_stats": {
-"ATH Breakout Watch": {
-"rows": 0,
-"alerts": 0,
-"at": "2026-12-30T19:59"
-},
-"New 52W High (confirmed)": {
-"rows": 0,
-"alerts": 0,
-"at": "2026-12-30T19:59"
-},
-"Exhaustion / Short Setup": {
-"rows": 0,
-"alerts": 0,
-"at": "2026-12-30T19:59"
-},
-"Overbought Signal": {
-"rows": 0,
-"alerts": 0,
-"at": "2026-12-30T20:00"
-},
-"Earnings Gap Down": {
-"rows": 0,
-"alerts": 0,
-"at": "2026-12-30T20:00"
-},
-"Analyst Downgrades": {
-"rows": 0,
-"alerts": 0,
-"at": "2026-12-30T20:00"
-},
-"Top Losers (news check)": {
-"rows": 0,
-"alerts": 0,
-"at": "2026-12-30T20:00"
-}
-}
+"scan_stats": {}
 }

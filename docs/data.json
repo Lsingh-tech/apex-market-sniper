@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-31T00:54+00:00",
+"updated": "2026-12-31T13:42+00:00",
 "market_open": false,
 "counts": {
 "breakout": 0,
 "undervalued": 0,
 "exhaustion": 0,
 "badnews": 0,
-"catalyst": 5,
+"catalyst": 1,
 "filing": 0
 },
 "modules": {
@@ -15,44 +15,6 @@
 "exhaustion": [],
 "badnews": [],
 "catalyst": [
-{
-"ticker": "COGT",
-"price": null,
-"score": 90,
-"direction": "WATCH",
-"headline": "COGT FDA catalyst DECISION DAY \u00b7 2026-12-30",
-"reasons": [
-"PDUFA: Bezuclastinib (CGT9486) - (SUMMIT)",
-"Cogent Biosciences",
-"cash runway ~36 months"
-],
-"links": [
-"https://www.pdufa.bio/pdufa/COGT-bezuclastinib-summit",
-"https://www.sec.gov/Archives/edgar/data/1622229/000119312526341315/cogt-ex99_1.htm"
-],
-"note": "",
-"sentiment": "",
-"ts": "2026-12-30T01:36:25.584089"
-},
-{
-"ticker": "IBRX",
-"price": null,
-"score": 75,
-"direction": "WATCH",
-"headline": "IBRX FDA catalyst T-7 \u00b7 2027-01-06",
-"reasons": [
-"PDUFA: ANKTIVA (N-803) + BCG - papillary-only BCG-unresponsive NMIBC",
-"ImmunityBio, Inc.",
-"cash runway ~16 months"
-],
-"links": [
-"https://www.pdufa.bio/fda-decision/IBRX-2026-10-14",
-"https://www.sec.gov/Archives/edgar/data/1326110/000132611026000077/ibrx-202684x8kexhibit991.htm"
-],
-"note": "",
-"sentiment": "",
-"ts": "2026-12-30T01:36:25.586442"
-},
 {
 "ticker": "PHAR",
 "price": null,
@@ -70,43 +32,6 @@
 "note": "",
 "sentiment": "",
 "ts": "2026-12-31T00:54:35.387416"
-},
-{
-"ticker": "PRAX",
-"price": null,
-"score": 60,
-"direction": "WATCH",
-"headline": "PRAX FDA catalyst T-30 \u00b7 2027-01-29",
-"reasons": [
-"PDUFA: ulixacaltamide",
-"Praxis Precision Medicines Inc.",
-"cash runway ~33 months"
-],
-"links": [
-"https://www.pdufa.bio/pdufa/PRAX-ulixacaltamide",
-"https://www.sec.gov/Archives/edgar/data/1689548/000168954826000101/prax-20261221.htm"
-],
-"note": "",
-"sentiment": "",
-"ts": "2026-12-30T01:36:25.588698"
-},
-{
-"ticker": "INSM",
-"price": null,
-"score": 60,
-"direction": "WATCH",
-"headline": "INSM FDA catalyst T-30 \u00b7 2027-01-28",
-"reasons": [
-"PDUFA: ARIKAYCE (amikacin liposome inhalation suspension) - MAC lung disease (sNDA)",
-"INSMED Inc"
-],
-"links": [
-"https://www.pdufa.bio/pdufa/INSM-arikayce",
-"https://www.prnewswire.com/news-releases/insmed-reports-third-quarter-2026-financial-results-and-provides-business-update-302922707.html"
-],
-"note": "",
-"sentiment": "",
-"ts": "2026-12-29T14:16:32.739719"
 }
 ],
 "filing": []
@@ -143,12 +68,23 @@
 "days": 10,
 "type": "PDUFA",
 "name": "Enspryng (satralizumab) - MOGAD (METEOROID)",
-"cap": 326101800887.0,
+"cap": 323286295242.0,
 "runway": null,
 "median_move": null,
 "url": "https://www.pdufa.bio/pdufa/RHHBY-enspryng-mogad"
 }
 ],
 "scorecard": [],
-"scan_stats": {}
+"scan_stats": {
+"Undervalued + Insider Buying": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-31T13:42"
+},
+"Recent Insider Buying": {
+"rows": 0,
+"alerts": 0,
+"at": "2026-12-31T13:42"
+}
+}
 }

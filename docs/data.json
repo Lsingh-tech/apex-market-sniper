@@ -1,12 +1,12 @@
 {
-"updated": "2027-01-01T01:29+00:00",
+"updated": "2027-01-01T14:13+00:00",
 "market_open": false,
 "counts": {
 "breakout": 0,
 "undervalued": 0,
 "exhaustion": 0,
 "badnews": 0,
-"catalyst": 1,
+"catalyst": 0,
 "filing": 0
 },
 "modules": {
@@ -14,26 +14,7 @@
 "undervalued": [],
 "exhaustion": [],
 "badnews": [],
-"catalyst": [
-{
-"ticker": "PHAR",
-"price": null,
-"score": 60,
-"direction": "WATCH",
-"headline": "PHAR FDA catalyst T-30 \u00b7 2027-01-30",
-"reasons": [
-"PDUFA: Joenja (leniolisib) lower doses - APDS, ages 4+ from 13 kg (sNDA)",
-"Pharming Group N.V."
-],
-"links": [
-"https://www.pdufa.bio/pdufa/PHAR-joenja",
-"https://www.sec.gov/Archives/edgar/data/1828316/000182831626000041/pharmingannouncesusfdaacce.htm"
-],
-"note": "",
-"sentiment": "",
-"ts": "2026-12-31T00:54:35.387416"
-}
-],
+"catalyst": [],
 "filing": []
 },
 "catalysts": [
@@ -68,12 +49,23 @@
 "days": 9,
 "type": "PDUFA",
 "name": "Enspryng (satralizumab) - MOGAD (METEOROID)",
-"cap": 323286295242.0,
+"cap": 320691613569.0,
 "runway": null,
 "median_move": null,
 "url": "https://www.pdufa.bio/pdufa/RHHBY-enspryng-mogad"
 }
 ],
 "scorecard": [],
-"scan_stats": {}
+"scan_stats": {
+"Undervalued + Insider Buying": {
+"rows": 0,
+"alerts": 0,
+"at": "2027-01-01T14:13"
+},
+"Recent Insider Buying": {
+"rows": 0,
+"alerts": 0,
+"at": "2027-01-01T14:13"
+}
+}
 }
